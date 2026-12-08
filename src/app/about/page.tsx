@@ -320,9 +320,6 @@ export default function AboutPage() {
                       {isAr ? 'مشروع 1518 — المنطقة السكنية 21' : 'Project 1518 — Residential Zone 21'}
                     </h4>
                   </div>
-                  <span className="text-xs px-3 py-1 rounded-full bg-ish-gold/15 text-ish-gold font-bold border border-ish-gold/30">
-                    {isAr ? 'تم التسليم' : 'Delivered'}
-                  </span>
                 </div>
               </div>
 
@@ -604,7 +601,7 @@ export default function AboutPage() {
                     : 'Open panoramic orientation and smart internal flow ensuring natural lighting and privacy.'}
                 </p>
                 <div className="flex items-center justify-between text-xs text-ish-gold pt-3 border-t border-white/5 font-semibold">
-                  <span>{isAr ? 'مساحات متنوعة واستلام رسمي' : 'Multiple layouts & Handover ready'}</span>
+                  <span>{isAr ? 'مساحات متنوعة' : 'Multiple layouts'}</span>
                   <Link href="/projects/project-1490" className="hover:underline">
                     {isAr ? 'التفاصيل' : 'Details'} &rarr;
                   </Link>

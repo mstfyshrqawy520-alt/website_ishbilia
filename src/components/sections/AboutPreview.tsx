@@ -145,7 +145,7 @@ export default function AboutPreview() {
                   <div className="absolute top-4 start-4">
                     <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-ish-black/85 backdrop-blur-md text-ish-gold text-xs font-bold border border-ish-gold/40 shadow-lg">
                       <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                      <span>{isAr ? 'مشروع 1518 • تسليم كامل' : 'Project 1518 • Delivered'}</span>
+                      <span>{isAr ? 'مشروع 1518' : 'Project 1518'}</span>
                     </span>
                   </div>
 
@@ -160,11 +160,7 @@ export default function AboutPreview() {
                       </span>
                     </div>
 
-                    <div className="grid grid-cols-3 gap-2 text-center pt-2 border-t border-white/10">
-                      <div>
-                        <span className="block text-base font-black gold-gradient-text">100%</span>
-                        <span className="text-[10px] text-ish-gray-light">{isAr ? 'نسبة الإنجاز' : 'Completed'}</span>
-                      </div>
+                    <div className="grid grid-cols-2 gap-2 text-center pt-2 border-t border-white/10">
                       <div>
                         <span className="block text-base font-black text-ish-white">111م²</span>
                         <span className="text-[10px] text-ish-gray-light">{isAr ? 'حدائق خاصة' : 'Gardens'}</span>

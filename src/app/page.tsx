@@ -6,7 +6,6 @@ import SadatDistrictsExplorer from '@/components/sections/SadatDistrictsExplorer
 import FeaturedProjects from '@/components/sections/FeaturedProjects';
 import SmartUnitFinder from '@/components/sections/SmartUnitFinder';
 import ProjectShowcaseVideo from '@/components/sections/ProjectShowcaseVideo';
-import LiveProgressTracker from '@/components/sections/LiveProgressTracker';
 import BrochureDownloadCTA from '@/components/sections/BrochureDownloadCTA';
 import LandOwners from '@/components/sections/LandOwners';
 import ContactCTA from '@/components/sections/ContactCTA';
@@ -45,8 +44,6 @@ export default function HomePage() {
 
       <SectionDivider />
 
-      {/* 5. Live Construction Progress Tracker (1518: 100%, 1490: 90%) */}
-      <LiveProgressTracker />
 
       <SectionDivider />
 

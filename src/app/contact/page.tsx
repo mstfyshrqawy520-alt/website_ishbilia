@@ -726,8 +726,8 @@ export default function ContactPage() {
                   </label>
                   <div className="space-y-2">
                     {[
-                      { id: '1518', nameAr: 'مشروع 1518 (المنطقة 29 - تم التسليم 100%)', nameEn: 'Project 1518 (Zone 29 - 100% Delivered)' },
-                      { id: '1490', nameAr: 'مشروع 1490 (المنطقة الذهبية - تشطيبات 90%)', nameEn: 'Project 1490 (Golden Zone - 90% Finishes)' },
+                      { id: '1518', nameAr: 'مشروع 1518 (المنطقة 29)', nameEn: 'Project 1518 (Zone 29)' },
+                      { id: '1490', nameAr: 'مشروع 1490 (المنطقة الذهبية)', nameEn: 'Project 1490 (Golden Zone)' },
                       { id: '810', nameAr: 'مشروع 810 (المنطقة 21 - سكني)', nameEn: 'Project 810 (Zone 21 - Residential)' }
                     ].map((p) => (
                       <button
