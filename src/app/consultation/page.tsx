@@ -51,8 +51,8 @@ export default function ConsultationPage() {
       id: 'commercial' as AdvisoryTrack,
       titleAr: 'استثمار تجاري وإداري',
       titleEn: 'Commercial & Administrative Investment',
-      descAr: 'حساب العوائد الإيجارية المتوقعة والنمو الرأسمالي لمشروع إشبيلية بلازا (قطعة 810) والأنشطة الإدارية.',
-      descEn: 'Projected rental yields and capital gains for Ishbilia Plaza (Plot 810) commercial and clinic spaces.',
+      descAr: 'حساب العوائد الإيجارية المتوقعة والنمو الرأسمالي للأنشطة التجارية والإدارية.',
+      descEn: 'Projected rental yields and capital gains for commercial and clinic spaces.',
       icon: '💼'
     },
     {

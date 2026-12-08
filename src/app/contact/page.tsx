@@ -53,10 +53,10 @@ export default function ContactPage() {
     },
     {
       id: 'commercial' as InquiryType,
-      labelAr: 'استثمار تجاري وإداري (مشروع بلازا 810)',
-      labelEn: 'Commercial & Administrative Plaza',
+      labelAr: 'استثمار تجاري وإداري',
+      labelEn: 'Commercial & Administrative',
       icon: '💼',
-      defaultMsg: 'أرغب في الاستفسار عن المساحات التجارية والإدارية المتاحة بمشروع إشبيلية بلازا (قطعة 810).'
+      defaultMsg: 'أرغب في الاستفسار عن المساحات التجارية والإدارية المتاحة لديكم.'
     },
     {
       id: 'engineering' as InquiryType,
@@ -103,7 +103,7 @@ export default function ContactPage() {
         ? 'مشروع 1518 (المنطقة 29)'
         : tourProject === '1490'
         ? 'مشروع 1490 (المنطقة الذهبية)'
-        : 'مشروع إشبيلية بلازا (قطعة 810)';
+        : 'مشروع 810 (المنطقة 21)';
     const text = isAr
       ? `السلام عليكم، أرغب في حجز موعد جولة معاينة ميدانية لمرافقة مهندس الموقع في *${projName}* ${tourDate ? `بتاريخ: ${tourDate}` : ''}. يرجى تأكيد الموعد.`
       : `Hello, I would like to schedule an escorted on-site tour for *${projName}* ${tourDate ? `on ${tourDate}` : ''}. Please confirm availability.`;
@@ -728,7 +728,7 @@ export default function ContactPage() {
                     {[
                       { id: '1518', nameAr: 'مشروع 1518 (المنطقة 29 - تم التسليم 100%)', nameEn: 'Project 1518 (Zone 29 - 100% Delivered)' },
                       { id: '1490', nameAr: 'مشروع 1490 (المنطقة الذهبية - تشطيبات 90%)', nameEn: 'Project 1490 (Golden Zone - 90% Finishes)' },
-                      { id: '810', nameAr: 'مشروع بلازا 810 (المنطقة المركزية - تجاري وإداري)', nameEn: 'Plaza 810 (Central Axis - Commercial)' }
+                      { id: '810', nameAr: 'مشروع 810 (المنطقة 21 - سكني)', nameEn: 'Project 810 (Zone 21 - Residential)' }
                     ].map((p) => (
                       <button
                         key={p.id}

@@ -45,7 +45,7 @@ export default function HomePage() {
 
       <SectionDivider />
 
-      {/* 5. Live Construction Progress Tracker (1518: 100%, 1490: 90%, 810: 80%) */}
+      {/* 5. Live Construction Progress Tracker (1518: 100%, 1490: 90%) */}
       <LiveProgressTracker />
 
       <SectionDivider />

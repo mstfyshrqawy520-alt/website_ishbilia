@@ -68,28 +68,6 @@ const progressProjectsData: ProgressProject[] = [
       { labelAr: 'المداخل واللاندسكيب والحدائق', labelEn: 'Lobbies & Landscaping', progress: 75 }
     ],
     whatsappContact: '201032032286'
-  },
-  {
-    id: 'proj-810',
-    slug: 'ishbilia-commercial-plaza',
-    plot: '810',
-    title: 'مشروع إشبيلية بلازا (810)',
-    titleEn: 'Ishbilia Plaza 810',
-    zone: 'المنطقة المركزية • محور استراتيجي',
-    zoneEn: 'Central Zone • Strategic Axis',
-    progressPercentage: 80,
-    currentPhase: 'أعمال المباني المتقدمة والتجهيزات الكهروميكانيكية.',
-    currentPhaseEn: 'Advanced masonry & electromechanical infrastructure.',
-    statusBadge: 'مرحلة متقدمة 80%',
-    statusBadgeEn: 'Advanced Phase 80%',
-    image: '/images/projects/project-810-clean-facade.jpg',
-    milestones: [
-      { labelAr: 'الهيكل الإنشائي والأسقف', labelEn: 'Concrete Structure', progress: 100 },
-      { labelAr: 'المباني والقواطع الداخلية', labelEn: 'Internal Partitions', progress: 90 },
-      { labelAr: 'التأسيسات الكهروميكانيكية', labelEn: 'Electromechanical', progress: 70 },
-      { labelAr: 'الواجهات وتجاليد الزجاج', labelEn: 'Glass Facades & Cladding', progress: 60 }
-    ],
-    whatsappContact: '201032032286'
   }
 ];
 
@@ -133,7 +111,7 @@ export default function LiveProgressTracker() {
         </div>
 
         {/* Live Progress Cards Grid */}
-        <MobileMore show={1} count={progressProjectsData.length} className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <MobileMore show={1} count={progressProjectsData.length} className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
           {progressProjectsData.map((project) => {
             const reportMessage = `السلام عليكم، أرغب في الحصول على أحدث تقرير مصور لنسب إنجاز ${project.title} (قطعة ${project.plot})`;
             const whatsappReportUrl = `https://wa.me/${project.whatsappContact}?text=${encodeURIComponent(reportMessage)}`;

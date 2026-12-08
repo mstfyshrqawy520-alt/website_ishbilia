@@ -2793,42 +2793,6 @@ const rawProjectsData: Project[] = [
         featuresEn: ['Distinctive view', 'Large reception', '3 bedrooms', '2 bathrooms', 'Terrace']
       }
     ]
-  },
-
-  // ==========================================
-  // المشروعات التجارية والإدارية
-  // ==========================================
-  {
-    id: 'project-plaza',
-    slug: 'ishbilia-commercial-plaza',
-    title: 'إشبيلية بلازا (تجاري وإداري)',
-    titleEn: 'Ishbilia Plaza (Commercial & Admin)',
-    plotNumber: '810',
-    zone: 'المنطقة المركزية',
-    zoneEn: 'Central Zone',
-    city: 'مدينة السادات',
-    cityEn: 'Sadat City',
-    type: 'تجاري - إداري',
-    typeEn: 'Commercial & Administrative',
-    status: 'in-progress',
-    statusLabel: 'قيد التخطيط والتنفيذ',
-    statusLabelEn: 'Under Planning & Execution',
-    description: 'مجمع تجاري وإداري متكامل مصمم بأحدث المعايير العصرية ليخدم الأنشطة التجارية والعيادات الطبية والمقرات الإدارية في مدينة السادات.',
-    descriptionEn: 'Integrated commercial and administrative complex designed with modern standards to serve commercial, clinic, and corporate activities.',
-    facadeImage: '/images/projects/project-810-clean-facade.jpg',
-    salesPhone: '01032032286',
-    salesWhatsapp: '201032032286',
-    locationHighlights: [
-      'موقع استراتيجي على محور رئيسي',
-      'تصميم مخصص لخدمة المقرات الإدارية والعيادات الطبية',
-      'مساحات تجارية متنوعة مع واجهات زجاجية واسعة'
-    ],
-    locationHighlightsEn: [
-      'Strategic location on main axis',
-      'Dedicated design for administrative offices and clinics',
-      'Versatile commercial spaces with broad glass facades'
-    ],
-    units: []
   }
 ];
 
@@ -2918,7 +2882,7 @@ export const projectsData: Project[] = allProjects.map((p) => {
   const loc = plotLocationsData[p.plotNumber];
   return {
     ...p,
-    // the building's own page; the commercial plaza shares plot 810 with a residential one
+    // the building's own page
     url: `/projects/${brochures[p.plotNumber] && p.units.length ? p.plotNumber : p.slug}`,
     googleMapsUrl:
       loc?.mapsUrl ||

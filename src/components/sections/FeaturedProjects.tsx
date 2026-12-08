@@ -24,7 +24,6 @@ export default function FeaturedProjects() {
     { id: 'all', labelAr: 'كافة المشروعات', labelEn: 'All Projects', icon: '🏛️' },
     { id: 'apartments', labelAr: 'شقق سكنية فاخرة', labelEn: 'Luxury Apartments', icon: '🏢' },
     { id: 'gardens', labelAr: 'أرضي بحديقة خاصة', labelEn: 'Ground with Garden', icon: '🌿' },
-    { id: 'commercial', labelAr: 'تجاري وإداري وبنتهاوس', labelEn: 'Commercial & Penthouse', icon: '💼' },
   ];
 
   // Filter logic

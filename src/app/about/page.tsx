@@ -616,7 +616,7 @@ export default function AboutPage() {
             <div className="glass-card rounded-2xl overflow-hidden border border-white/10 hover:border-ish-gold/50 transition-all duration-300 group shadow-xl">
               <div className="aspect-[4/3] relative overflow-hidden">
                 <Image
-                  src="/images/projects/project-810-clean-facade.jpg"
+                  src="/images/plots/810/facade.jpg"
                   alt="مشروع 810"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -632,12 +632,12 @@ export default function AboutPage() {
                 </h3>
                 <p className="text-sm text-ish-gray mb-4">
                   {isAr
-                    ? 'موقع حيوي متميز قريب من كافة الخدمات الرئيسية مع جراجات خاصة وتأمين إلكتروني.'
-                    : 'Prime residential location close to core city facilities with private parking.'}
+                    ? 'على الميدان الفاصل بين المنطقتين 14 و21، على بعد خطوات من طريق الأكسدة.'
+                    : 'Residential building on the square between Zones 14 and 21, steps from the Oxidation Road.'}
                 </p>
                 <div className="flex items-center justify-between text-xs text-ish-gold pt-3 border-t border-white/5 font-semibold">
-                  <span>{isAr ? 'كامل العدادات والموافقات' : 'Full meters & Utility connections'}</span>
-                  <Link href="/projects/project-810" className="hover:underline">
+                  <span>{isAr ? 'متاح للحجز' : 'Available'}</span>
+                  <Link href="/projects/810" className="hover:underline">
                     {isAr ? 'التفاصيل' : 'Details'} &rarr;
                   </Link>
                 </div>
