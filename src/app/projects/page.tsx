@@ -122,6 +122,20 @@ export default function ProjectsPage() {
         </div>
       </section>
 
+      {/* Interactive building page */}
+      <div className="section-dark px-4 py-6">
+        <Link
+          href="/projects/1341"
+          className="max-w-3xl mx-auto flex items-center justify-between gap-3 rounded-2xl border border-ish-gold/50 bg-ish-gold/10 hover:bg-ish-gold/20 transition-colors px-5 py-4"
+        >
+          <span>
+            <strong className="block text-ish-white text-sm sm:text-base">{isAr ? 'عمارة 1341 — جولة تفاعلية' : 'Building 1341 — Interactive Tour'}</strong>
+            <span className="block text-ish-gray-light text-xs">{isAr ? 'اختار الدور والشقة وشوفها من جوه' : 'Pick a floor and apartment, then look inside'}</span>
+          </span>
+          <span className="text-ish-gold font-bold text-lg">{isAr ? '←' : '→'}</span>
+        </Link>
+      </div>
+
       {/* Featured Spotlight Project */}
       {featuredProject && (
         <section className="py-10 section-dark border-b border-white/10">

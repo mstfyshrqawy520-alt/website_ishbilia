@@ -567,7 +567,7 @@ p, span, a, li, label, input, textarea, select, button {
    PHONES & TABLETS
    ============================================ */
 
-@media (max-width: 639px) {
+@media (max-width: 1279px) {
   .contact-dock {
     top: auto;
     left: 0;
