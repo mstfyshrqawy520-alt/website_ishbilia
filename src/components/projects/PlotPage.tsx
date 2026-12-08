@@ -8,6 +8,7 @@ import media from '@/data/plotMedia.json';
 import { plotLocationsData } from '@/data/projects';
 import { usePlotMapModal } from '@/context/PlotMapContext';
 import DriveMedia from '@/components/projects/DriveMedia';
+import ZoneMedia from '@/components/projects/ZoneMedia';
 import s from '@/app/projects/1341/page.module.css';
 
 export type PlotUnit = { area: number; garden?: number; beds: number; baths: number; pos: string };
@@ -161,6 +162,7 @@ export default function PlotPage({ plot, calculatorHref }: { plot: string; calcu
               {data.near.map((x, i) => <li key={x}><b>{i + 1}</b>{x}</li>)}
             </ul>
             {plotLocationsData[plot] && <button className={s.ghost} onClick={() => openPlotMap(plot)}>📍 شوف القطعة على الخريطة</button>}
+            <ZoneMedia zone={data.zone} />
           </div>
         </div>
       </section>

@@ -4,6 +4,7 @@ import { useRef, useState } from 'react';
 import Image from 'next/image';
 import s from './page.module.css';
 import DriveMedia from '@/components/projects/DriveMedia';
+import ZoneMedia from '@/components/projects/ZoneMedia';
 
 // NOTE: images in /images/projects/1341 are temporary stills cut from the concept video.
 const IMG = '/images/projects/1341';
@@ -189,6 +190,11 @@ export default function Project1341Page() {
             </p>
           </div>
         </div>
+      </section>
+
+      <section className={s.section}>
+        <h2><small>المنطقة 29</small>المنطقة على الخريطة</h2>
+        <ZoneMedia zone="z29" />
       </section>
 
       <DriveMedia plot="1341" />

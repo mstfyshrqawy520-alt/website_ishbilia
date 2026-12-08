@@ -1,0 +1,8 @@
+.zone { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+.buttons a, .buttons button { flex: 1 1 140px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid rgba(212,175,55,.5); border-radius: 999px; font-size: 13px; font-weight: 700; color: var(--ish-gold); cursor: pointer; }
+.buttons button[aria-pressed='true'] { background: var(--ish-gold); color: #111; }
+.video { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 14px; background: #111; }
+.map { display: block; }
+.map img { width: 100%; max-height: 420px; object-fit: contain; background: #fff; border-radius: 14px; display: block; }
+.map span { display: block; text-align: center; font-size: 11px; opacity: .7; padding-top: 4px; }

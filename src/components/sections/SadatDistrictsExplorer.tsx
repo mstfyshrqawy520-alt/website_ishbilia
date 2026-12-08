@@ -4,6 +4,8 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { useLanguage } from '@/i18n/LanguageProvider';
 import { useScrollReveal } from '@/lib/motion/useScrollAnimation';
+import ZoneMedia from '@/components/projects/ZoneMedia';
+import plots from '@/data/plots.json';
 
 interface DistrictProject {
   titleAr: string;
@@ -30,6 +32,8 @@ interface District {
   idealFor: string;
   idealForEn: string;
 }
+
+const zoneKeys: Record<string, string> = { 'zone-22': 'golden', 'rawda-rayhan': 'rawda', 'zone-35': 'z35', 'zone-29': 'z29', 'zone-21': 'z21' };
 
 const districtsData: District[] = [
   {
@@ -449,6 +453,19 @@ export default function SadatDistrictsExplorer() {
                 </div>
               </div>
 
+              {/* Aerial view, zone map and every plot we have there */}
+              <ZoneMedia key={activeDistrict.id} zone={zoneKeys[activeDistrict.id]} isAr={isAr} />
+              <div className="flex flex-wrap gap-2">
+                <span className="w-full text-xs font-bold text-ish-gold">{isAr ? 'قطعنا في المنطقة:' : 'Our plots here:'}</span>
+                {Object.entries(plots)
+                  .filter(([, p]) => p.zone === zoneKeys[activeDistrict.id])
+                  .map(([n]) => (
+                    <Link key={n} href={`/projects/${n}`} className="min-h-11 min-w-14 inline-flex items-center justify-center rounded-lg border border-white/15 hover:border-ish-gold text-sm font-bold text-ish-white">
+                      {n}
+                    </Link>
+                  ))}
+              </div>
+
               {/* Ishbilia Projects in this District */}
               <div className="rounded-xl p-5 bg-gradient-to-br from-ish-gold/15 via-ish-black/80 to-ish-black border border-ish-gold/30">
                 <div className="flex items-center gap-2 mb-3">
@@ -462,7 +479,7 @@ export default function SadatDistrictsExplorer() {
                   {activeDistrict.projectsInDistrict.map((project, pIdx) => (
                     <Link
                       key={pIdx}
-                      href={`/projects/${project.slug.match(/d+/)?.[0] ?? project.slug}`}
+                      href={`/projects/${project.slug.match(/\d+/)?.[0] ?? project.slug}`}
                       className="group block p-3 rounded-lg bg-white/5 hover:bg-ish-gold/10 border border-white/5 hover:border-ish-gold/40 transition-all"
                     >
                       <div className="flex items-center justify-between mb-1">
