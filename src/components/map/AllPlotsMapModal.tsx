@@ -265,7 +265,7 @@ export default function AllPlotsMapModal() {
             {matchedProject && (
               <div className="pt-1 text-center border-t border-white/10">
                 <Link
-                  href={`/projects/${matchedProject.slug}`}
+                  href={matchedProject.url!}
                   onClick={closePlotMap}
                   className="text-xs text-ish-gold hover:underline font-bold inline-flex items-center gap-1"
                 >

@@ -462,7 +462,7 @@ export default function SadatDistrictsExplorer() {
                   {activeDistrict.projectsInDistrict.map((project, pIdx) => (
                     <Link
                       key={pIdx}
-                      href={`/projects/${project.slug}`}
+                      href={`/projects/${project.slug.match(/d+/)?.[0] ?? project.slug}`}
                       className="group block p-3 rounded-lg bg-white/5 hover:bg-ish-gold/10 border border-white/5 hover:border-ish-gold/40 transition-all"
                     >
                       <div className="flex items-center justify-between mb-1">

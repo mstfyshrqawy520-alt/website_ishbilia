@@ -1,3 +1,6 @@
+import plots from './plots.json';
+import plotMedia from './plotMedia.json';
+
 export interface ProjectUnit {
   id: string;
   name: string;
@@ -16,6 +19,7 @@ export interface ProjectUnit {
 export interface Project {
   id: string;
   slug: string;
+  url?: string;
   title: string;
   titleEn: string;
   plotNumber: string;
@@ -2828,10 +2832,94 @@ const rawProjectsData: Project[] = [
   }
 ];
 
-export const projectsData: Project[] = rawProjectsData.map((p) => {
+// Units, drawings and facades come from the brochures (src/data/plots.json).
+const zoneNames: Record<string, [string, string]> = {
+  rawda: ['الروضة والريحان', 'Al-Rawda & Al-Rayhan'],
+  z21: ['المنطقة 21', 'Zone 21'],
+  golden: ['المنطقة الذهبية (22)', 'The Golden Zone (22)'],
+  z29: ['المنطقة 29', 'Zone 29'],
+  z35: ['المنطقة 35', 'Zone 35'],
+};
+
+type BrochureUnit = { area: number; garden?: number; beds: number; baths: number; pos: string };
+type BrochurePlot = { zone: string; near: string[]; ground: BrochureUnit[]; typical: BrochureUnit[]; phones: string[] };
+const brochures = plots as Record<string, BrochurePlot>;
+const media = plotMedia as unknown as Record<string, { facade: { src: string }; pages: { kind: string; src: string }[] }>;
+
+function fromBrochure(plot: string) {
+  const b = brochures[plot];
+  const m = media[plot];
+  const page = (kind: string) => m.pages.find((x) => x.kind === kind || x.kind === 'details')?.src;
+  const unit = (u: BrochureUnit, floor: 'ground' | 'typical', i: number): ProjectUnit => {
+    const floorAr = floor === 'ground' ? 'أرضي' : 'متكرر';
+    return {
+      id: `${plot}-${floor}-${i + 1}`,
+      name: `شقة ${floorAr} ${i + 1} — ${u.area} م²`,
+      nameEn: `${floor === 'ground' ? 'Ground' : 'Typical'} Apartment ${i + 1} — ${u.area} m²`,
+      floor,
+      area: u.area,
+      gardenArea: u.garden,
+      bedrooms: u.beds,
+      bathrooms: u.baths,
+      orientation: u.pos,
+      orientationEn: floor === 'ground' ? 'Ground floor' : 'Typical floor',
+      features: [u.pos, ...(u.garden ? [`حديقة خاصة ${u.garden} م²`] : [])],
+      featuresEn: u.garden ? [`Private garden ${u.garden} m²`] : [],
+    };
+  };
+  return {
+    facadeImage: m.facade.src,
+    locationImage: page('location'),
+    groundFloorImage: page('ground'),
+    typicalFloorImage: page('typical'),
+    units: [...b.ground.map((u, i) => unit(u, 'ground', i)), ...b.typical.map((u, i) => unit(u, 'typical', i))],
+  };
+}
+
+const listed = new Set(rawProjectsData.filter((p) => p.units.length).map((p) => p.plotNumber));
+
+// plots that have a brochure but no hand-written entry yet
+const brochureOnly = Object.keys(brochures)
+  .filter((plot) => !listed.has(plot))
+  .map((plot) => {
+    const b = brochures[plot];
+    const [zone, zoneEn] = zoneNames[b.zone];
+    return {
+      id: `project-${plot}-res`,
+      slug: `ishbilia-${plot}`,
+      title: `إشبيلية ${plot} — ${zone}`,
+      titleEn: `Ishbilia ${plot} — ${zoneEn}`,
+      plotNumber: plot,
+      zone,
+      zoneEn,
+      city: 'مدينة السادات',
+      cityEn: 'Sadat City',
+      type: 'سكني',
+      typeEn: 'Residential',
+      status: 'available' as const,
+      statusLabel: 'متاح للحجز',
+      statusLabelEn: 'Available',
+      description: b.near.join(' • '),
+      descriptionEn: `Residential building on plot ${plot}, ${zoneEn}, Sadat City.`,
+      locationHighlights: b.near,
+      locationHighlightsEn: [`${zoneEn}, Sadat City`],
+      salesPhone: b.phones[0],
+      salesWhatsapp: `2${b.phones[0]}`,
+      ...fromBrochure(plot),
+    };
+  });
+
+const allProjects = [
+  ...rawProjectsData.map((p) => (brochures[p.plotNumber] && p.units.length ? { ...p, ...fromBrochure(p.plotNumber) } : p)),
+  ...brochureOnly,
+];
+
+export const projectsData: Project[] = allProjects.map((p) => {
   const loc = plotLocationsData[p.plotNumber];
   return {
     ...p,
+    // the building's own page; the commercial plaza shares plot 810 with a residential one
+    url: `/projects/${brochures[p.plotNumber] && p.units.length ? p.plotNumber : p.slug}`,
     googleMapsUrl:
       loc?.mapsUrl ||
       `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(

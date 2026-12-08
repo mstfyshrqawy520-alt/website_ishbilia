@@ -8,8 +8,21 @@ import { useLanguage } from '@/i18n/LanguageProvider';
 import { projectsData, Project, ProjectUnit, getProjectLocationUrl } from '@/data/projects';
 import { usePlotMapModal } from '@/context/PlotMapContext';
 import MobileMore from '@/components/ui/MobileMore';
+import PlotPage from '@/components/projects/PlotPage';
+import plots from '@/data/plots.json';
 
-export default function ProjectDetailPage() {
+// A plot number opens the building page (Arabic); the full slug keeps the detailed page with the calculator.
+export default function ProjectRoute() {
+  const slug = (useParams()?.slug as string) || '';
+  const { lang } = useLanguage();
+  if (slug in plots && lang === 'ar') {
+    const listed = projectsData.find((p) => p.plotNumber === slug && p.units.length);
+    return <PlotPage key={slug} plot={slug} calculatorHref={listed && `/projects/${listed.slug}`} />;
+  }
+  return <ProjectDetailPage />;
+}
+
+function ProjectDetailPage() {
   const params = useParams();
   const slug = (params?.slug as string) || '';
   const { lang } = useLanguage();

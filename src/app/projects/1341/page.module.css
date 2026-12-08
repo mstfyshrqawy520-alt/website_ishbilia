@@ -70,3 +70,20 @@
 .form p[role='status'] { color: #4ade80; font-size: 13px; }
 .phones { display: flex; justify-content: center; gap: 20px; }
 .phones a { min-height: 44px; display: flex; align-items: center; font-weight: 900; color: var(--ish-gold); }
+
+/* shared with the per-plot pages */
+a.gold, a.ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; }
+.plotHero { padding-top: 110px; display: grid; gap: 22px; text-align: center; }
+.plotHero h1 { font-size: clamp(2.4rem, 9vw, 4.5rem); font-weight: 900; color: var(--ish-gold); line-height: 1.3; }
+@media (min-width: 900px) { .plotHero { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: center; } }
+.sheet { display: block; position: relative; }
+.sheet span { position: absolute; bottom: 8px; inset-inline-start: 8px; background: rgba(0,0,0,.7); border-radius: 999px; padding: 3px 12px; font-size: 11px; }
+.garden { color: #4ade80; opacity: 1 !important; }
+.gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+@media (min-width: 700px) { .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.gallery img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 12px; display: block; }
+.gallery figcaption, .videos figcaption { font-size: 12px; text-align: center; opacity: .75; padding-top: 4px; }
+.videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 12px; }
+.video { aspect-ratio: 16 / 9; border: 1px solid rgba(212,175,55,.35); border-radius: 16px; overflow: hidden; background: #111; }
+.video iframe, .video button { width: 100%; height: 100%; border: 0; }
+.video button { font-size: 42px; color: var(--ish-gold); }

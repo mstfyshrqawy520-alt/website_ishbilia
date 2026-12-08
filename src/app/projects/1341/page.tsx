@@ -3,6 +3,7 @@
 import { useRef, useState } from 'react';
 import Image from 'next/image';
 import s from './page.module.css';
+import DriveMedia from '@/components/projects/DriveMedia';
 
 // NOTE: images in /images/projects/1341 are temporary stills cut from the concept video.
 const IMG = '/images/projects/1341';
@@ -189,6 +190,8 @@ export default function Project1341Page() {
           </div>
         </div>
       </section>
+
+      <DriveMedia plot="1341" />
 
       <section className={s.section} id="book">
         <h2><small>للحجز والاستفسار</small>احجز وحدتك الآن</h2>

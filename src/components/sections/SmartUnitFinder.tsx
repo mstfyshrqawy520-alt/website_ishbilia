@@ -436,7 +436,7 @@ export default function SmartUnitFinder() {
                           <div className="p-4 flex gap-4">
                             {/* Image */}
                             <Link
-                              href={`/projects/${match.project.slug}`}
+                              href={match.project.url!}
                               className="relative w-20 h-20 rounded-xl overflow-hidden shrink-0 border border-white/10"
                             >
                               <Image
@@ -450,7 +450,7 @@ export default function SmartUnitFinder() {
 
                             {/* Info */}
                             <div className="flex-1 min-w-0">
-                              <Link href={`/projects/${match.project.slug}`}>
+                              <Link href={match.project.url!}>
                                 <h4 className="font-bold text-sm text-ish-white truncate hover:text-ish-gold transition-colors cursor-pointer">
                                   {isAr ? match.project.title : match.project.titleEn}
                                 </h4>

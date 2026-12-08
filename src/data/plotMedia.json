@@ -1,0 +1,1869 @@
+{
+ "162": {
+  "brochure": "1az-ufpvPFFS-_1VAxWhjf8UTz1dG701a",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/162/location.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/162/ground.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/162/typical.jpg",
+    "w": 1100,
+    "h": 1572
+   }
+  ],
+  "photos": [],
+  "renders": [],
+  "videos": [],
+  "facade": {
+   "src": "/images/plots/162/facade.jpg",
+   "w": 1100,
+   "h": 786
+  }
+ },
+ "190": {
+  "brochure": "1HuhXq3HSYsq8vwFyI2IwnjpdqHNaX5ka",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/190/location.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/190/ground.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/190/typical.jpg",
+    "w": 1100,
+    "h": 1572
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/190/photo-1.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "/images/plots/190/photo-2.jpg",
+    "w": 1200,
+    "h": 1600
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "1KLjC2M0BcbUqeHooT7SwGzyr8qwcPeY7",
+    "title": "فيديو المشروع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/190/facade.jpg",
+   "w": 1100,
+   "h": 786
+  }
+ },
+ "198": {
+  "brochure": "1YJGejBYr50RGOKtRmwfGiJCbfchM5mtH",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/198/location.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/198/ground.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/198/typical.jpg",
+    "w": 1100,
+    "h": 1572
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/198/photo-1.jpg",
+    "w": 1200,
+    "h": 1600
+   },
+   {
+    "src": "/images/plots/198/photo-2.jpg",
+    "w": 1200,
+    "h": 900
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "16f8zwgauKMgT0XWyrodLdxs3VXWdX18l",
+    "title": "فيديو المشروع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/198/facade.jpg",
+   "w": 1100,
+   "h": 786
+  }
+ },
+ "421": {
+  "brochure": "1dUn_TwEI_-CeJL-5KmW5a8ixpDuBtv4c",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/421/location.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/421/ground.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/421/typical.jpg",
+    "w": 1100,
+    "h": 1572
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/421/photo-1.jpg",
+    "w": 1200,
+    "h": 900
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "1vY05ey4tt8IUliMr7oDOUyuMXmG-ykaC",
+    "title": "فيديو الموقع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/421/facade.jpg",
+   "w": 1100,
+   "h": 786
+  }
+ },
+ "571": {
+  "brochure": "1ue4Vpip63A1CKTJr-tug2Ya3OIBN2x7T",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/571/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/571/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/571/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [],
+  "renders": [],
+  "videos": [],
+  "facade": {
+   "src": "/images/plots/571/facade.jpg",
+   "w": 1100,
+   "h": 785
+  }
+ },
+ "578": {
+  "brochure": "1AGEGW2eZv9RujG4OEfaSiW5oa2WN3vxl",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/578/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/578/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/578/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/578/photo-1.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "/images/plots/578/photo-2.jpg",
+    "w": 1200,
+    "h": 900
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "1i5zzfzmvPX20osjc6giWTKtoLinMY8hN",
+    "title": "فيديو المشروع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/578/facade.jpg",
+   "w": 1100,
+   "h": 785
+  }
+ },
+ "584": {
+  "brochure": "1lILPd1zxhzUkVxJCGFOlKZJRkfGN49n1",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/584/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/584/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/584/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/584/photo-1.jpg",
+    "w": 1200,
+    "h": 900
+   }
+  ],
+  "renders": [],
+  "videos": [],
+  "facade": {
+   "src": "/images/plots/584/facade.jpg",
+   "w": 1100,
+   "h": 785
+  }
+ },
+ "602": {
+  "brochure": "12DN-6ONbHTrYUjTJFm_jbInPfGKSezL3",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/602/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/602/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/602/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [],
+  "renders": [],
+  "videos": [],
+  "facade": {
+   "kind": "location",
+   "src": "/images/plots/602/location.jpg",
+   "w": 1100,
+   "h": 1556,
+   "real": true
+  }
+ },
+ "621": {
+  "brochure": "1_f-hHDtA8tFjnnS1Fep3PZQ8oee90jud",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/621/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/621/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/621/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/621/photo-1.jpg",
+    "w": 1200,
+    "h": 900
+   }
+  ],
+  "renders": [],
+  "videos": [],
+  "facade": {
+   "src": "/images/plots/621/photo-1.jpg",
+   "w": 1200,
+   "h": 900,
+   "real": true
+  }
+ },
+ "623": {
+  "brochure": "1HrJvLN29iEk9PYySH6TnPYYo8T54WIXv",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/623/location.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/623/ground.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/623/typical.jpg",
+    "w": 1100,
+    "h": 1572
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/623/photo-1.jpg",
+    "w": 1200,
+    "h": 900
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "13hmXGllCOan0_rM_h9YAFNoFPbVHcmS3",
+    "title": "فيديو الموقع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/623/facade.jpg",
+   "w": 1100,
+   "h": 786
+  }
+ },
+ "637": {
+  "brochure": "1ssws_pISTQQTD79DhlTYRT6EPmpR_L_y",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/637/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/637/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/637/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/637/photo-1.jpg",
+    "w": 1200,
+    "h": 900
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "1h1Fj25G4Ed-DsUFIp_4HW-NLMFfgsfqG",
+    "title": "فيديو الموقع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/637/facade.jpg",
+   "w": 1100,
+   "h": 785
+  }
+ },
+ "638": {
+  "brochure": "1_rK-uL2uwb4ho_TCb9Ikaz2op-L4YzUn",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/638/location.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/638/ground.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/638/typical.jpg",
+    "w": 1100,
+    "h": 1572
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/638/photo-1.jpg",
+    "w": 1200,
+    "h": 1600
+   },
+   {
+    "src": "/images/plots/638/photo-2.jpg",
+    "w": 1200,
+    "h": 1600
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "1tPXHA6rH-OSI5Zg29dKsoQyAkrwx8FKh",
+    "title": "فيديو المشروع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/638/facade.jpg",
+   "w": 1100,
+   "h": 786
+  }
+ },
+ "657": {
+  "brochure": "18MTzACw7RGhbcIafoOj80AKd4T8k5Www",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/657/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/657/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/657/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [],
+  "renders": [],
+  "videos": [],
+  "facade": {
+   "kind": "location",
+   "src": "/images/plots/657/location.jpg",
+   "w": 1100,
+   "h": 1556,
+   "real": true
+  }
+ },
+ "659": {
+  "brochure": "1Mz_Mu9p_Qa26o6yaB2KNYv3V5rOgx7X_",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/659/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/659/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/659/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [],
+  "renders": [
+   {
+    "label": "659 ارضي خلفي",
+    "src": "/images/plots/659/unit-1.jpg",
+    "w": 800,
+    "h": 800
+   },
+   {
+    "label": "ارضي امامي ناحية 658",
+    "src": "/images/plots/659/unit-2.jpg",
+    "w": 800,
+    "h": 800
+   },
+   {
+    "label": "ارضي امامي ناحية 662",
+    "src": "/images/plots/659/unit-3.jpg",
+    "w": 800,
+    "h": 800
+   },
+   {
+    "label": "اول علوي بحري خلفي",
+    "src": "/images/plots/659/unit-4.jpg",
+    "w": 800,
+    "h": 800
+   },
+   {
+    "label": "علوي امامي ناحية 658",
+    "src": "/images/plots/659/unit-5.jpg",
+    "w": 800,
+    "h": 800
+   },
+   {
+    "label": "علوي امامي ناحية 662",
+    "src": "/images/plots/659/unit-6.jpg",
+    "w": 800,
+    "h": 800
+   }
+  ],
+  "videos": [
+   {
+    "id": "1clMqg3_L7PZzck2KVgUaOvrIRng9QHGn",
+    "title": "فيديو المشروع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/659/facade.jpg",
+   "w": 1100,
+   "h": 785
+  }
+ },
+ "696": {
+  "brochure": "1CNujTZ0_yA_OzykEfweJta7r5G5J2ruU",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/696/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/696/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/696/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/696/photo-1.jpg",
+    "w": 1200,
+    "h": 900
+   }
+  ],
+  "renders": [],
+  "videos": [],
+  "facade": {
+   "src": "/images/plots/696/facade.jpg",
+   "w": 1100,
+   "h": 785
+  }
+ },
+ "786": {
+  "brochure": "1qgzRd_RM2wi2KARd_hWegSF2oPuOzHWy",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/786/location.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/786/ground.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/786/typical.jpg",
+    "w": 1100,
+    "h": 1572
+   }
+  ],
+  "photos": [],
+  "renders": [],
+  "videos": [],
+  "facade": {
+   "src": "/images/plots/786/facade.jpg",
+   "w": 1100,
+   "h": 786
+  }
+ },
+ "810": {
+  "brochure": "1CTe0NVie4vOJVrMkuue1vmH2rqf0-Lr5",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/810/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/810/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/810/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/810/photo-1.jpg",
+    "w": 1200,
+    "h": 675
+   },
+   {
+    "src": "/images/plots/810/photo-2.jpg",
+    "w": 1200,
+    "h": 675
+   }
+  ],
+  "renders": [
+   {
+    "label": "شقة امامي",
+    "src": "/images/plots/810/unit-1.jpg",
+    "w": 800,
+    "h": 800
+   },
+   {
+    "label": "شقة خلفي",
+    "src": "/images/plots/810/unit-2.jpg",
+    "w": 800,
+    "h": 800
+   },
+   {
+    "label": "شقة علوي خلفي",
+    "src": "/images/plots/810/unit-3.jpg",
+    "w": 800,
+    "h": 800
+   },
+   {
+    "label": "علوي امامي يسار ناحية 813",
+    "src": "/images/plots/810/unit-4.jpg",
+    "w": 800,
+    "h": 800
+   },
+   {
+    "label": "علوي امامي",
+    "src": "/images/plots/810/unit-5.jpg",
+    "w": 800,
+    "h": 800
+   }
+  ],
+  "videos": [
+   {
+    "id": "1P-DhoPJgo4S9CQ9idmYvO1phCFedzav2",
+    "title": "فيديو المشروع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/810/facade.jpg",
+   "w": 1100,
+   "h": 785
+  }
+ },
+ "814": {
+  "brochure": "1F6dJHbkTZ3pwSjSvj1hhpbwIVxwJe5PW",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/814/location.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/814/ground.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/814/typical.jpg",
+    "w": 1100,
+    "h": 1572
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/814/photo-1.jpg",
+    "w": 1200,
+    "h": 1600
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "1cv2wpeHRtE7NiKELG5w9XR_Mlm2tyRyl",
+    "title": "فيديو المشروع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/814/facade.jpg",
+   "w": 1100,
+   "h": 739
+  }
+ },
+ "855": {
+  "brochure": "11lZXVLelF-MYoZn87uK6f6xzMwKmoRsW",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/855/location.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/855/ground.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/855/typical.jpg",
+    "w": 1100,
+    "h": 1572
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/855/photo-1.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "/images/plots/855/photo-2.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "/images/plots/855/photo-3.jpg",
+    "w": 1200,
+    "h": 900
+   }
+  ],
+  "renders": [],
+  "videos": [],
+  "facade": {
+   "src": "/images/plots/855/facade.jpg",
+   "w": 1100,
+   "h": 786
+  }
+ },
+ "1064": {
+  "brochure": "1_QuMZXJegrupfcw0xrLTb8O3Eh7AV_6r",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1064/location.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/1064/ground.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1064/typical.jpg",
+    "w": 1100,
+    "h": 1572
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1064/photo-1.jpg",
+    "w": 1200,
+    "h": 1600
+   },
+   {
+    "src": "/images/plots/1064/photo-2.jpg",
+    "w": 1200,
+    "h": 1600
+   },
+   {
+    "src": "/images/plots/1064/photo-3.jpg",
+    "w": 1200,
+    "h": 675
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "1Wv38H5jsl2m9kTmLVp88JRMgDSh_qA4o",
+    "title": "فيديو الموقع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/1064/facade.jpg",
+   "w": 1100,
+   "h": 786
+  }
+ },
+ "1152": {
+  "brochure": "1Hm934KZbltl3OilBIyxKzt-AKvTN5whq",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1152/location.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/1152/ground.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1152/typical.jpg",
+    "w": 1100,
+    "h": 1572
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1152/photo-1.jpg",
+    "w": 1200,
+    "h": 1600
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "17JCZkmlw7Wb9r5QPoSZPqTWQX_NdUo7H",
+    "title": "فيديو المشروع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/1152/facade.jpg",
+   "w": 1100,
+   "h": 786
+  }
+ },
+ "1164": {
+  "brochure": "1tvCuC3wj4BQlA5bZTtzuCr2sWAulZ5jp",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1164/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/1164/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1164/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1164/photo-1.jpg",
+    "w": 1200,
+    "h": 900
+   }
+  ],
+  "renders": [
+   {
+    "label": "ارضي امامي ناحيةممر",
+    "src": "/images/plots/1164/unit-1.jpg",
+    "w": 800,
+    "h": 800
+   },
+   {
+    "label": "علوي امامي يسار ناصية ممر",
+    "src": "/images/plots/1164/unit-2.jpg",
+    "w": 800,
+    "h": 800
+   },
+   {
+    "label": "علوي امامي يمين ناحية 1165",
+    "src": "/images/plots/1164/unit-3.jpg",
+    "w": 800,
+    "h": 800
+   },
+   {
+    "label": "علوي بحري ناحية 1163",
+    "src": "/images/plots/1164/unit-4.jpg",
+    "w": 800,
+    "h": 800
+   },
+   {
+    "label": "ناحية  1165 ارضي امامي",
+    "src": "/images/plots/1164/unit-5.jpg",
+    "w": 800,
+    "h": 800
+   }
+  ],
+  "videos": [
+   {
+    "id": "1VZ9s2dLyXY6mXTzkcYfMSyCDsQ9Eb7Kn",
+    "title": "فيديو المشروع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/1164/facade.jpg",
+   "w": 1100,
+   "h": 697
+  }
+ },
+ "1165": {
+  "brochure": "1wUiywsfhNufC49Zw0BA45u8MHESxrjgZ",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1165/location.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/1165/ground.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1165/typical.jpg",
+    "w": 1100,
+    "h": 1572
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1165/photo-1.jpg",
+    "w": 1200,
+    "h": 1600
+   },
+   {
+    "src": "/images/plots/1165/photo-2.jpg",
+    "w": 1200,
+    "h": 1600
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "1AJZvhI3_z9qY8Wnnwc8KPEpaUlLqUfp3",
+    "title": "فيديو المشروع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/1165/facade.jpg",
+   "w": 1100,
+   "h": 786
+  }
+ },
+ "1167": {
+  "brochure": "1SP8WRruMw6O6maxTtVq1AxAsztSpZivh",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1167/location.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/1167/ground.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1167/typical.jpg",
+    "w": 1100,
+    "h": 1572
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1167/photo-1.jpg",
+    "w": 1200,
+    "h": 1600
+   }
+  ],
+  "renders": [],
+  "videos": [],
+  "facade": {
+   "src": "/images/plots/1167/facade.jpg",
+   "w": 1100,
+   "h": 786
+  }
+ },
+ "1220": {
+  "brochure": "1631IqsadM3Om9x3SFtagZoKLCBckKlFE",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1220/location.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/1220/ground.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1220/typical.jpg",
+    "w": 1100,
+    "h": 1572
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1220/photo-1.jpg",
+    "w": 1200,
+    "h": 1600
+   }
+  ],
+  "renders": [
+   {
+    "label": "ثالث علوى خلفى",
+    "src": "/images/plots/1220/unit-1.jpg",
+    "w": 800,
+    "h": 800
+   }
+  ],
+  "videos": [
+   {
+    "id": "14nd-8SEp6S7fsaPrdQjG965tp2SQs3Rj",
+    "title": "فيديو المشروع"
+   },
+   {
+    "id": "12b3HTVlAzwyp40_LZNzdozY9Uz0RIvBk",
+    "title": "فيديو المشروع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/1220/facade.jpg",
+   "w": 1100,
+   "h": 786
+  }
+ },
+ "1230": {
+  "brochure": "1XBaKH-9ceJCeknnWG_SWmxWZDoqlWhgz",
+  "pages": [
+   {
+    "kind": "details",
+    "src": "/images/plots/1230/details.jpg",
+    "w": 1600,
+    "h": 2263
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1230/photo-1.jpg",
+    "w": 1200,
+    "h": 900
+   }
+  ],
+  "renders": [],
+  "videos": [],
+  "facade": {
+   "src": "/images/plots/1230/facade.jpg",
+   "w": 1100,
+   "h": 545
+  }
+ },
+ "1297": {
+  "brochure": "1A7Msz7u5vA5M9EWP7RWJqwfbMrhICUhs",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1297/location.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/1297/ground.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1297/typical.jpg",
+    "w": 1100,
+    "h": 1572
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1297/photo-1.jpg",
+    "w": 1200,
+    "h": 1600
+   },
+   {
+    "src": "/images/plots/1297/photo-2.jpg",
+    "w": 1200,
+    "h": 1600
+   },
+   {
+    "src": "/images/plots/1297/photo-3.jpg",
+    "w": 1200,
+    "h": 1600
+   }
+  ],
+  "renders": [
+   {
+    "label": "ارضي بحري شرقي ناحية 1300",
+    "src": "/images/plots/1297/unit-1.jpg",
+    "w": 800,
+    "h": 800
+   },
+   {
+    "label": "ارضي بحري غربي ناحية 1296 (2)",
+    "src": "/images/plots/1297/unit-2.jpg",
+    "w": 800,
+    "h": 800
+   },
+   {
+    "label": "ثالث علوي بحري شرقي ناحية 1300",
+    "src": "/images/plots/1297/unit-3.jpg",
+    "w": 800,
+    "h": 800
+   },
+   {
+    "label": "ثالث علوي بحري غربي ناحية 1296",
+    "src": "/images/plots/1297/unit-4.jpg",
+    "w": 800,
+    "h": 800
+   }
+  ],
+  "videos": [
+   {
+    "id": "12SthPRjF8OyX3L_hjsmUtf_7PZyz0Dhu",
+    "title": "فيديو المشروع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/1297/facade.jpg",
+   "w": 1100,
+   "h": 786
+  }
+ },
+ "1301": {
+  "brochure": "1zQW2utcp06oKKlaJ4wVc1442NyFsdIcI",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1301/location.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/1301/ground.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1301/typical.jpg",
+    "w": 1100,
+    "h": 1572
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1301/photo-1.jpg",
+    "w": 1200,
+    "h": 1450
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "1mOUBfVwfZM_HZoVHYvnq3IWPJ3gpu0Qh",
+    "title": "فيديو المشروع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/1301/photo-1.jpg",
+   "w": 1200,
+   "h": 1450,
+   "real": true
+  }
+ },
+ "1307": {
+  "brochure": "1_uijtO5AaIr7aXimZP4MToa_DhAFBLu5",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1307/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1307/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1307/photo-1.jpg",
+    "w": 1200,
+    "h": 675
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "1BI3J0g3UqesXJQA3RS2Xk1lYE2B3Gy-f",
+    "title": "فيديو المشروع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/1307/facade.jpg",
+   "w": 1100,
+   "h": 785
+  }
+ },
+ "1317": {
+  "brochure": "1W_oe63dEMkl0UcYUCqnEYOG7Bu9tVpxt",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1317/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/1317/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1317/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1317/photo-1.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "/images/plots/1317/photo-2.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "/images/plots/1317/photo-3.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "/images/plots/1317/photo-4.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "/images/plots/1317/photo-5.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "/images/plots/1317/photo-6.jpg",
+    "w": 1200,
+    "h": 555
+   },
+   {
+    "src": "/images/plots/1317/photo-7.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "/images/plots/1317/photo-8.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "/images/plots/1317/photo-9.jpg",
+    "w": 1200,
+    "h": 675
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "1EUCZr-Iw3G1iYm8nKtq6HpzqCLSJUHBA",
+    "title": "فيديو المشروع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/1317/facade.jpg",
+   "w": 1100,
+   "h": 785
+  }
+ },
+ "1341": {
+  "brochure": "17Fy8S4ljTphAV3FtongjK-kSyaxBWzyZ",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1341/location.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/1341/ground.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1341/typical.jpg",
+    "w": 1100,
+    "h": 1572
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1341/photo-1.jpg",
+    "w": 1200,
+    "h": 1600
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "1tM7GbDbqyQ-oMDiSFZ91-F2Y9hvXKsDb",
+    "title": "فيديو المشروع"
+   },
+   {
+    "id": "1kTwwTzXlOOjtgZjMKDOCL2a4iIr85LJF",
+    "title": "فيديو الموقع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/1341/facade.jpg",
+   "w": 1100,
+   "h": 739
+  }
+ },
+ "1371": {
+  "brochure": "1jXez9vC_85xgQhurFuI1OV62lZRk1DoQ",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1371/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/1371/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1371/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1371/photo-1.jpg",
+    "w": 1200,
+    "h": 900
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "1ICZOAWYvdGsDxzzbovUyZEOgqheQWz-v",
+    "title": "فيديو الموقع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/1371/facade.jpg",
+   "w": 1100,
+   "h": 785
+  }
+ },
+ "1372": {
+  "brochure": "1JUqRbKkYIa3lmSKf1qZoj5him3B2scZl",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1372/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/1372/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1372/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1372/photo-1.jpg",
+    "w": 1200,
+    "h": 900
+   }
+  ],
+  "renders": [],
+  "videos": [],
+  "facade": {
+   "src": "/images/plots/1372/facade.jpg",
+   "w": 1100,
+   "h": 785
+  }
+ },
+ "1378": {
+  "brochure": "1YjN0az9J1ZDNMPp9t9If_8qJgdcRj85E",
+  "pages": [
+   {
+    "kind": "details",
+    "src": "/images/plots/1378/details.jpg",
+    "w": 1600,
+    "h": 2263
+   }
+  ],
+  "photos": [],
+  "renders": [],
+  "videos": [],
+  "facade": {
+   "src": "/images/plots/1378/facade.jpg",
+   "w": 1100,
+   "h": 763
+  }
+ },
+ "1413": {
+  "brochure": "1vPDauML_Da4t_90Lz8wvq6ZS5H8EFK9z",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1413/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/1413/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1413/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1413/photo-1.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "/images/plots/1413/photo-2.jpg",
+    "w": 1200,
+    "h": 675
+   },
+   {
+    "src": "/images/plots/1413/photo-3.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "/images/plots/1413/photo-4.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "/images/plots/1413/photo-5.jpg",
+    "w": 1200,
+    "h": 675
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "1uSsdqr7wHcgxMV8Wo8dDUQHJztTtnllw",
+    "title": "فيديو المشروع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/1413/facade.jpg",
+   "w": 1100,
+   "h": 785
+  }
+ },
+ "1445": {
+  "brochure": "1Ygj7jGp_w04uZG-kCCQv4qacq7aS-fdK",
+  "pages": [
+   {
+    "kind": "details",
+    "src": "/images/plots/1445/details.jpg",
+    "w": 1600,
+    "h": 2263
+   }
+  ],
+  "photos": [],
+  "renders": [],
+  "videos": [],
+  "facade": {
+   "src": "/images/plots/1445/facade.jpg",
+   "w": 1100,
+   "h": 677
+  }
+ },
+ "1483": {
+  "brochure": "1DGVibOcaiaLHXsWZ667-PbWrRsO4vMF0",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1483/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/1483/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1483/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1483/photo-1.jpg",
+    "w": 1200,
+    "h": 1600
+   },
+   {
+    "src": "/images/plots/1483/photo-2.jpg",
+    "w": 1200,
+    "h": 1600
+   },
+   {
+    "src": "/images/plots/1483/photo-3.jpg",
+    "w": 1200,
+    "h": 1600
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "138HUcIjCXOHJeS-rztrUmKxKdhMjSut8",
+    "title": "فيديو المشروع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/1483/facade.jpg",
+   "w": 1100,
+   "h": 785
+  }
+ },
+ "1488": {
+  "brochure": "1Zu0DZ-I5bD_7gn6PHAiAwp542irQNaZ4",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1488/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/1488/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1488/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1488/photo-1.jpg",
+    "w": 1200,
+    "h": 900
+   }
+  ],
+  "renders": [],
+  "videos": [],
+  "facade": {
+   "src": "/images/plots/1488/facade.jpg",
+   "w": 1100,
+   "h": 785
+  }
+ },
+ "1490": {
+  "brochure": "1PETLdUMRUB9u235ID5f-3prPhlsKoVnO",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1490/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/1490/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1490/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1490/photo-1.jpg",
+    "w": 1200,
+    "h": 900
+   }
+  ],
+  "renders": [],
+  "videos": [],
+  "facade": {
+   "src": "/images/plots/1490/facade.jpg",
+   "w": 1100,
+   "h": 785
+  }
+ },
+ "1500": {
+  "brochure": "13IN7D5KKPDNLHsj-X5-EXrXWV5jV32xB",
+  "pages": [
+   {
+    "kind": "details",
+    "src": "/images/plots/1500/details.jpg",
+    "w": 1600,
+    "h": 2263
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1500/photo-1.jpg",
+    "w": 1200,
+    "h": 675
+   }
+  ],
+  "renders": [],
+  "videos": [],
+  "facade": {
+   "src": "/images/plots/1500/facade.jpg",
+   "w": 1100,
+   "h": 638
+  }
+ },
+ "1518": {
+  "brochure": "1tC8t1Qme23mpJBjBZZX1iN99pMjeXUYq",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1518/location.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/1518/ground.jpg",
+    "w": 1100,
+    "h": 1572
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1518/typical.jpg",
+    "w": 1100,
+    "h": 1572
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1518/photo-1.jpg",
+    "w": 1200,
+    "h": 675
+   },
+   {
+    "src": "/images/plots/1518/photo-2.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "/images/plots/1518/photo-3.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "/images/plots/1518/photo-4.jpg",
+    "w": 1200,
+    "h": 900
+   }
+  ],
+  "renders": [],
+  "videos": [
+   {
+    "id": "1-qKMZa24kNB-bciUoueqI-kiAi0pGm-z",
+    "title": "فيديو المشروع"
+   },
+   {
+    "id": "10g7ODjVqEI0yLVpiktMwSJbx1dBIasUk",
+    "title": "فيديو الموقع"
+   }
+  ],
+  "facade": {
+   "src": "/images/plots/1518/facade.jpg",
+   "w": 1100,
+   "h": 786
+  }
+ },
+ "1536": {
+  "brochure": "18Vb8E4I_EfHybHQ5g9KrzmEdu34LS0bV",
+  "pages": [
+   {
+    "kind": "location",
+    "src": "/images/plots/1536/location.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "ground",
+    "src": "/images/plots/1536/ground.jpg",
+    "w": 1100,
+    "h": 1556
+   },
+   {
+    "kind": "typical",
+    "src": "/images/plots/1536/typical.jpg",
+    "w": 1100,
+    "h": 1556
+   }
+  ],
+  "photos": [
+   {
+    "src": "/images/plots/1536/photo-1.jpg",
+    "w": 1200,
+    "h": 900
+   }
+  ],
+  "renders": [],
+  "videos": [],
+  "facade": {
+   "src": "/images/plots/1536/photo-1.jpg",
+   "w": 1200,
+   "h": 900,
+   "real": true
+  }
+ }
+}

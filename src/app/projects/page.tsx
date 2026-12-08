@@ -209,7 +209,7 @@ export default function ProjectsPage() {
                   {/* Action Buttons */}
                   <div className="flex flex-wrap items-center gap-3 pt-3">
                     <Link
-                      href={`/projects/${featuredProject.slug}`}
+                      href={featuredProject.url!}
                       className="btn-gold text-xs sm:text-sm py-2.5 px-6 rounded-lg shadow-lg inline-flex items-center gap-2 font-bold"
                     >
                       <span>{isAr ? 'استعراض المخططات والوحدات' : 'Explore Floor Plans & Units'}</span>
@@ -351,7 +351,7 @@ export default function ProjectsPage() {
                   >
                     {/* Card Media Header */}
                     <div>
-                      <Link href={`/projects/${project.slug}`} className="block relative h-60 bg-ish-black overflow-hidden">
+                      <Link href={project.url!} className="block relative h-60 bg-ish-black overflow-hidden">
                         <Image
                           src={project.facadeImage}
                           alt={project.title}
@@ -381,7 +381,7 @@ export default function ProjectsPage() {
 
                       {/* Card Body */}
                       <div className="p-6">
-                        <Link href={`/projects/${project.slug}`}>
+                        <Link href={project.url!}>
                           <h3 className="text-ish-white font-bold text-lg mb-2 group-hover:text-ish-gold transition-colors font-headline">
                             {isAr ? project.title : project.titleEn}
                           </h3>
@@ -427,7 +427,7 @@ export default function ProjectsPage() {
                     {/* Card Footer Actions */}
                     <div className="p-6 pt-0 border-t border-white/10 flex items-center justify-between gap-2 mt-auto">
                       <Link
-                        href={`/projects/${project.slug}`}
+                        href={project.url!}
                         className="text-xs font-bold text-ish-white hover:text-ish-gold flex items-center gap-1 transition-colors py-2"
                       >
                         <span>{isAr ? 'المخططات والتفاصيل' : 'Plans & Details'}</span>

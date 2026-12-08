@@ -145,7 +145,7 @@ export default function LiveProgressTracker() {
               >
                 {/* Image & Progress Overlay */}
                 <Link
-                  href={`/projects/${project.slug}`}
+                  href={`/projects/${project.slug.match(/d+/)?.[0] ?? project.slug}`}
                   className="relative h-56 w-full overflow-hidden bg-ish-black block cursor-pointer"
                 >
                   <Image
@@ -176,7 +176,7 @@ export default function LiveProgressTracker() {
                 {/* Card Body */}
                 <div className="p-6 flex-1 flex flex-col justify-between">
                   <div>
-                    <Link href={`/projects/${project.slug}`}>
+                    <Link href={`/projects/${project.slug.match(/d+/)?.[0] ?? project.slug}`}>
                       <h3 className="text-xl font-bold text-ish-white mb-2 group-hover:text-ish-gold transition-colors font-headline cursor-pointer">
                         {isAr ? project.title : project.titleEn}
                       </h3>
@@ -228,7 +228,7 @@ export default function LiveProgressTracker() {
                   <div className="space-y-2">
                     {/* Primary Button: View Dedicated Project Page */}
                     <Link
-                      href={`/projects/${project.slug}`}
+                      href={`/projects/${project.slug.match(/d+/)?.[0] ?? project.slug}`}
                       className="w-full py-2.5 px-3 rounded-xl text-xs font-bold text-ish-gold bg-white/5 border border-ish-gold/30 hover:bg-ish-gold hover:text-ish-black transition-all flex items-center justify-center gap-1.5 cursor-pointer"
                     >
                       <span>{isAr ? 'صفحة المشروع والمخططات الهندسية' : 'Project Blueprint & Specs'}</span>
