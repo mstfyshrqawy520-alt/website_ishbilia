@@ -6,6 +6,7 @@ import Image from 'next/image';
 import { useLanguage } from '@/i18n/LanguageProvider';
 import SectionDivider from '@/components/ui/SectionDivider';
 import GoogleMapShowcase from '@/components/sections/GoogleMapShowcase';
+import MobileMore from '@/components/ui/MobileMore';
 
 type InquiryType = 'residential' | 'land' | 'commercial' | 'engineering';
 
@@ -92,11 +93,6 @@ export default function ContactPage() {
 
     const url = `https://wa.me/${targetPhone}?text=${encodeURIComponent(text)}`;
     window.open(url, '_blank');
-    setIsSubmitted(true);
-  };
-
-  const handleRegularSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
     setIsSubmitted(true);
   };
 
@@ -239,7 +235,7 @@ export default function ContactPage() {
                 ✉️
               </div>
               <span className="block text-xs text-ish-gray-light">{isAr ? 'البريد الرسمي' : 'Official Email'}</span>
-              <span className="block text-xs sm:text-sm font-bold text-ish-white truncate">
+              <span className="block text-xs sm:text-sm font-bold text-ish-white break-words min-w-0">
                 ishbilia1210
               </span>
             </a>
@@ -333,7 +329,7 @@ export default function ContactPage() {
                 </button>
               </div>
             ) : (
-              <form onSubmit={handleRegularSubmit} className="space-y-6">
+              <form onSubmit={handleWhatsAppSend} className="space-y-6">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                   {/* Full Name */}
                   <div>
@@ -648,11 +644,11 @@ export default function ContactPage() {
               <div className="pt-4 border-t border-white/10 space-y-2">
                 <a
                   href="mailto:ishbilia1210@gmail.com"
-                  className="w-full py-2.5 px-3 rounded-lg bg-ish-black border border-white/10 hover:border-ish-gold text-xs font-bold text-ish-white flex items-center justify-between transition-colors truncate"
+                  className="w-full py-2.5 px-3 rounded-lg bg-ish-black border border-white/10 hover:border-ish-gold text-xs font-bold text-ish-white flex items-center justify-between transition-colors break-words min-w-0"
                   dir="ltr"
                 >
                   <span className="text-ish-gold">✉️</span>
-                  <span className="truncate">ishbilia1210@gmail.com</span>
+                  <span className="break-words min-w-0">ishbilia1210@gmail.com</span>
                 </a>
                 <div className="text-center">
                   <span className="text-[10px] text-ish-gray-light block">
@@ -1018,7 +1014,7 @@ export default function ContactPage() {
             <div className="gold-line max-w-xs mx-auto mb-4" />
           </div>
 
-          <div className="max-w-3xl mx-auto space-y-4">
+          <MobileMore show={4} count={faqs.length} className="max-w-3xl mx-auto space-y-4">
             {faqs.map((faq, idx) => {
               const isOpen = openFaqIndex === idx;
               return (
@@ -1051,14 +1047,14 @@ export default function ContactPage() {
                 </div>
               );
             })}
-          </div>
+          </MobileMore>
 
           {/* Social Channels Strip */}
           <div className="mt-16 text-center">
             <h3 className="text-xs font-bold text-ish-gold uppercase tracking-wider mb-4">
               {isAr ? 'تابعنا على المنصات الرسمية' : 'Follow Ishbilia Developments'}
             </h3>
-            <div className="flex justify-center gap-4">
+            <div className="flex flex-wrap justify-center gap-4">
               <a
                 href="https://www.facebook.com/Ishbilia.realestate/"
                 target="_blank"

@@ -1,7 +1,6 @@
 'use client';
 
 import Hero from '@/components/sections/Hero';
-import UrgencyTicker from '@/components/sections/UrgencyTicker';
 import AboutPreview from '@/components/sections/AboutPreview';
 import SadatDistrictsExplorer from '@/components/sections/SadatDistrictsExplorer';
 import FeaturedProjects from '@/components/sections/FeaturedProjects';
@@ -9,10 +8,7 @@ import SmartUnitFinder from '@/components/sections/SmartUnitFinder';
 import ProjectShowcaseVideo from '@/components/sections/ProjectShowcaseVideo';
 import LiveProgressTracker from '@/components/sections/LiveProgressTracker';
 import BrochureDownloadCTA from '@/components/sections/BrochureDownloadCTA';
-import ServicesGrid from '@/components/sections/ServicesGrid';
-import WhyIshbilia from '@/components/sections/WhyIshbilia';
 import LandOwners from '@/components/sections/LandOwners';
-import GoogleMapShowcase from '@/components/sections/GoogleMapShowcase';
 import ContactCTA from '@/components/sections/ContactCTA';
 import SectionDivider from '@/components/ui/SectionDivider';
 
@@ -21,9 +17,6 @@ export default function HomePage() {
     <>
       {/* 1. Hero Section (100% Protected & Preserved) */}
       <Hero />
-
-      {/* 1.5. Live Urgency & Limited Opportunities Ticker */}
-      <UrgencyTicker />
 
       <SectionDivider />
 
@@ -62,25 +55,8 @@ export default function HomePage() {
 
       <SectionDivider />
 
-      {/* 6. Comprehensive Services Overview */}
-      <ServicesGrid />
-
-      <SectionDivider />
-
-      {/* 7. Why Ishbilia Engineering Trust & Guarantees Teaser */}
-      <WhyIshbilia />
-
-      <SectionDivider />
-
       {/* 8. Land Owners Hub & Joint Venture */}
       <LandOwners />
-
-      <SectionDivider />
-
-      {/* 8.5. Live Interactive Google Maps - HQ & Sadat City Developments */}
-      <section className="section-container relative z-10 mb-16" id="google-maps-location">
-        <GoogleMapShowcase />
-      </section>
 
       <SectionDivider />
 

@@ -554,3 +554,95 @@ p, span, a, li, label, input, textarea, select, button {
   transform: translateY(0);
   transition: opacity 0.5s ease, transform 0.5s ease;
 }
+
+/* Hero entrance: pure CSS so the text never waits for JavaScript */
+@keyframes heroIn {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+.hero-in { animation: heroIn 0.5s ease both; }
+@media (prefers-reduced-motion: reduce) { .hero-in { animation: none; } }
+
+/* ============================================
+   PHONES & TABLETS
+   ============================================ */
+
+@media (max-width: 639px) {
+  .contact-dock {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    translate: none;
+    transform: none;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 6px 12px calc(6px + env(safe-area-inset-bottom));
+    border-radius: 0;
+    border-width: 1px 0 0;
+    background: rgba(10, 10, 10, 0.94);
+  }
+  .contact-dock a { width: 44px; height: 44px; }
+  body { padding-bottom: calc(57px + env(safe-area-inset-bottom)); }
+}
+
+/* comfortable touch targets */
+@media (max-width: 1023px) {
+  header button,
+  main button,
+  main a[class*="rounded"],
+  footer a,
+  footer button { min-height: 40px; }
+
+  footer a:not([class*="flex"]):not([class*="block"]),
+  main nav a,
+  main a[class*="hover:underline"],
+  main a[class*="transition-colors"]:not([class*="flex"]):not([class*="block"]):not([class*="rounded"]) {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+  }
+}
+
+/* plots map: keep the map itself visible on phones */
+@media (max-width: 639px) {
+  .pm-modal { height: calc(100dvh - 16px); }
+  .pm-head { padding: 8px 10px; gap: 6px; }
+  .pm-head p { display: none; }
+  .pm-head h3 { font-size: 13px; }
+  .pm-card { padding: 8px; bottom: 6px; inset-inline: 6px; }
+  .pm-card > * + * { margin-top: 6px; }
+  .pm-card .w-14 { width: 40px; height: 40px; }
+}
+
+/* ============================================
+   CALMER PHONE LAYOUT (desktop untouched)
+   ============================================ */
+
+.mm-btn { display: none; list-style: none; }
+
+@media (min-width: 640px) {
+  .mm > :nth-last-child(2) { margin-bottom: 0; }
+}
+
+@media (max-width: 639px) {
+  .mm:not(.mm-open).mm-1 > :nth-child(n + 2):not(.mm-btn),
+  .mm:not(.mm-open).mm-2 > :nth-child(n + 3):not(.mm-btn),
+  .mm:not(.mm-open).mm-3 > :nth-child(n + 4):not(.mm-btn),
+  .mm:not(.mm-open).mm-4 > :nth-child(n + 5):not(.mm-btn),
+  .mm:not(.mm-open).mm-6 > :nth-child(n + 7):not(.mm-btn) { display: none; }
+
+  .mm-btn { display: block; grid-column: 1 / -1; }
+  .mm-btn button {
+    width: 100%;
+    min-height: 44px;
+    border-radius: 12px;
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    color: var(--ish-gold);
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .section-rhythm { padding-block: 44px; }
+  main section[class*="py-2"] { padding-block: 44px; }
+}

@@ -230,7 +230,7 @@ export default function ProjectShowcaseVideo() {
 
           {/* Gradient overlay at bottom & top */}
           <div className="absolute top-0 inset-x-0 h-20 bg-gradient-to-b from-black/70 via-black/20 to-transparent pointer-events-none z-10" />
-          <div className="absolute bottom-0 inset-x-0 h-32 bg-gradient-to-t from-black/85 via-black/50 to-transparent pointer-events-none z-10" />
+          <div className="hidden sm:block absolute bottom-0 inset-x-0 h-32 bg-gradient-to-t from-black/85 via-black/50 to-transparent pointer-events-none z-10" />
 
           {/* Top Bar: Live Badge & Sound Toggle */}
           <div className="absolute top-4 start-4 end-4 z-20 flex items-center justify-between pointer-events-auto">
@@ -259,7 +259,7 @@ export default function ProjectShowcaseVideo() {
           <button
             type="button"
             onClick={handlePrev}
-            className="absolute top-1/2 start-3 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/60 hover:bg-black/90 text-white border border-white/20 flex items-center justify-center opacity-70 hover:opacity-100 transition-all cursor-pointer backdrop-blur-md shadow-lg"
+            className="absolute top-[28vw] sm:top-1/2 start-3 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/60 hover:bg-black/90 text-white border border-white/20 flex items-center justify-center opacity-70 hover:opacity-100 transition-all cursor-pointer backdrop-blur-md shadow-lg"
             aria-label="Previous plot"
           >
             <span>{isAr ? '→' : '←'}</span>
@@ -267,14 +267,14 @@ export default function ProjectShowcaseVideo() {
           <button
             type="button"
             onClick={handleNext}
-            className="absolute top-1/2 end-3 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/60 hover:bg-black/90 text-white border border-white/20 flex items-center justify-center opacity-70 hover:opacity-100 transition-all cursor-pointer backdrop-blur-md shadow-lg"
+            className="absolute top-[28vw] sm:top-1/2 end-3 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/60 hover:bg-black/90 text-white border border-white/20 flex items-center justify-center opacity-70 hover:opacity-100 transition-all cursor-pointer backdrop-blur-md shadow-lg"
             aria-label="Next plot"
           >
             <span>{isAr ? '←' : '→'}</span>
           </button>
 
           {/* Bottom Info & Action Strip */}
-          <div className="absolute bottom-4 start-4 end-4 z-20 flex flex-col sm:flex-row sm:items-end justify-between gap-3 pointer-events-auto">
+          <div className="relative p-4 sm:p-0 sm:absolute sm:bottom-4 sm:start-4 sm:end-4 z-20 flex flex-col sm:flex-row sm:items-end justify-between gap-3 pointer-events-auto">
             <div className="max-w-md">
               <h3 className="text-white font-bold text-lg sm:text-xl font-headline drop-shadow-md">
                 {isAr ? activePlot.titleAr : activePlot.titleEn}
@@ -282,7 +282,7 @@ export default function ProjectShowcaseVideo() {
               <p className="text-ish-gold text-xs sm:text-sm font-semibold drop-shadow-md">
                 {isAr ? activePlot.zoneAr : activePlot.zoneEn}
               </p>
-              <p className="text-white/70 text-[11px] sm:text-xs line-clamp-1 mt-0.5">
+              <p className="text-white/70 text-[11px] sm:text-xs sm:line-clamp-1 mt-0.5">
                 {isAr ? activePlot.descriptionAr : activePlot.descriptionEn}
               </p>
             </div>

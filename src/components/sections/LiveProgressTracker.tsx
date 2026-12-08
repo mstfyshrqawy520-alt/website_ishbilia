@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useLanguage } from '@/i18n/LanguageProvider';
 import { useScrollReveal } from '@/lib/motion/useScrollAnimation';
+import MobileMore from '@/components/ui/MobileMore';
 
 interface ProgressProject {
   id: string;
@@ -132,7 +133,7 @@ export default function LiveProgressTracker() {
         </div>
 
         {/* Live Progress Cards Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <MobileMore show={1} count={progressProjectsData.length} className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {progressProjectsData.map((project) => {
             const reportMessage = `السلام عليكم، أرغب في الحصول على أحدث تقرير مصور لنسب إنجاز ${project.title} (قطعة ${project.plot})`;
             const whatsappReportUrl = `https://wa.me/${project.whatsappContact}?text=${encodeURIComponent(reportMessage)}`;
@@ -249,7 +250,7 @@ export default function LiveProgressTracker() {
               </div>
             );
           })}
-        </div>
+        </MobileMore>
 
         {/* Commitment Banner */}
         <div className="mt-12 p-6 rounded-2xl glass-card border border-ish-gold/30 bg-gradient-to-r from-ish-gold/10 via-ish-black to-ish-gold/10 text-center max-w-4xl mx-auto shadow-2xl">

@@ -1,9 +1,9 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import ClientLayout from "@/components/layout/ClientLayout";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ishbilia.dev"),
+  metadataBase: new URL("https://websiteishbilia.vercel.app"),
   title: "إشبيلية | Ishbilia Real Estate Development - شركة إشبيلية للتطوير العقاري",
   description: "شركة إشبيلية للتطوير العقاري — نبني مدينة أفضل مشروع بعد مشروع. خدمات تطوير عقاري متكاملة في مدينة السادات: تصميم معماري، بناء، تراخيص، تشطيبات، وتطوير أراضي.",
   keywords: "إشبيلية, Ishbilia, تطوير عقاري, مدينة السادات, عقارات, بناء, تراخيص, real estate, development, Sadat City",
@@ -34,11 +34,16 @@ export const metadata: Metadata = {
   },
 };
 
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+};
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="ar" dir="rtl" className="h-full antialiased" suppressHydrationWarning>
       <head>
-        <link rel="canonical" href="https://ishbilia.dev/" />
         <meta name="theme-color" content="#0A0A0A" />
         <script
           type="application/ld+json"
@@ -48,7 +53,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               "@type": "RealEstateAgent",
               name: "إشبيلية - Ishbilia",
               description: "شركة إشبيلية للتطوير العقاري",
-              url: "https://ishbilia.dev/",
+              url: "https://websiteishbilia.vercel.app/",
               telephone: ["+201016144927", "+201032032286"],
               email: "ishbilia1210@gmail.com",
               address: {

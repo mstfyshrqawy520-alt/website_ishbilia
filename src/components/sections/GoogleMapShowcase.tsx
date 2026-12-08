@@ -155,7 +155,7 @@ export default function GoogleMapShowcase() {
                 }`}
               >
                 <span className="text-[10px] block opacity-80 mb-0.5">{loc.badge}</span>
-                <strong className="text-xs truncate block">{isAr ? loc.nameAr : loc.nameEn}</strong>
+                <strong className="text-xs break-words min-w-0 block">{isAr ? loc.nameAr : loc.nameEn}</strong>
               </button>
             );
           })}

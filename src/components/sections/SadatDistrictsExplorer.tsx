@@ -22,8 +22,6 @@ interface District {
   tagEn: string;
   description: string;
   descriptionEn: string;
-  growthRate: string;
-  rentalYield: string;
   character: string;
   characterEn: string;
   projectsInDistrict: DistrictProject[];
@@ -45,8 +43,6 @@ const districtsData: District[] = [
       'قلب المنطقة الذهبية في مدينة السادات؛ الخيار الأفضل لصفوة العائلات والمستثمرين. تجمع بين الهدوء الراقي وقربها الشديد من مدرسة فيوتشر، نادي City Club، مدرسة التعليم الأساسي، وقوس خدمات المولات الكبرى.',
     descriptionEn:
       'The heart of Sadat City’s Golden Zone; the prime choice for elite families and discerning investors. Combines high serenity with walking proximity to Future School, City Club, and the Malls Arc.',
-    growthRate: '+30% سنوياً',
-    rentalYield: '11% - 13%',
     character: 'عمارات وفيلات فاخرة محاطة بحدائق خاصة وأرقى مجمعات الخدمات والتعليم',
     characterEn: 'Luxury residences surrounded by private gardens & educational hubs',
     projectsInDistrict: [
@@ -105,8 +101,6 @@ const districtsData: District[] = [
       'موقع إستثنائي مباشرة أمام الفاصل النموذجي بين حيي الروضة والريحان، على بعد خطوات من طريق الأكسدة والمحور المركزي الجديد وجامعة الريادة ومسجد الروضة، مع تميز استثنائي في مساحات الحدائق الخاصة التي تصل إلى 197 م².',
     descriptionEn:
       'An exceptional location fronting the green central divider between Al-Rawda & Al-Rayhan, steps from Oxidation Road, Al-Rayada University, and Al-Rawda Mosque, boasting gardens up to 197m².',
-    growthRate: '+33% سنوياً',
-    rentalYield: '12% - 15%',
     character: 'قصور وعمارات سكنية ذات واجهات غير مجروحة تطل على مسطحات خضراء',
     characterEn: 'Open facade residences fronting lush landscaped corridors',
     projectsInDistrict: [
@@ -165,8 +159,6 @@ const districtsData: District[] = [
       'الموقع الاستراتيجي الأبرز المواجه مباشرة لجامعة مدينة السادات ومول وكومبوند جولدن ليف. قطع دابل فيس ناصية غير مجروحة تمنحك قيمة استثمارية فورية وسهولة مطلقة للوصول لكافة المعالم.',
     descriptionEn:
       'The prime commercial-residential corridor directly facing Sadat City University and Golden Leaf Mall & Compound, featuring unblocked double-face corner plots right on the Central Axis.',
-    growthRate: '+31% سنوياً',
-    rentalYield: '13% - 16%',
     character: 'واجهات دابل فيس ناصية نيوكلاسيكية على الشارع والمحور المركزي',
     characterEn: 'Double-face corner neoclassical residences on Central Axis',
     projectsInDistrict: [
@@ -218,8 +210,6 @@ const districtsData: District[] = [
       'الامتداد العمراني الحديث والأسرع صعوداً في مدينة السادات؛ يقع مباشرة على طريق الأكسدة الحيوي والمحور المركزي الجديد، وعلى بعد خمس قطع فقط من سور الجامعة (130م)، بجوار نادي سات الترفيهي.',
     descriptionEn:
       'The modern, fastest-appreciating urban expansion in Sadat City; directly on Oxidation Road & New Central Axis, just 130m from the university wall, next to SAT Sports Club.',
-    growthRate: '+34% سنوياً',
-    rentalYield: '12% - 14%',
     character: 'عمران حديث متطور يجمع القرب الجامعي المباشر وأحدث المخططات المعمارية',
     characterEn: 'Modern university-adjacent district with high capital appreciation',
     projectsInDistrict: [
@@ -278,8 +268,6 @@ const districtsData: District[] = [
       'المنطقة السكنية الأكثر رقياً وهدوءاً؛ تتميز بالشوارع العريضة، الكثافة السكانية المنخفضة، القرب من فاصل الـ 14 والـ 21 وفاصل الـ 21 والـ 22، و3 دقائق فقط من مدرسة فيوتشر ونادي City Club.',
     descriptionEn:
       'The most serene residential quarter in Sadat City, known for wide boulevards, low density, proximity to 14/21 and 21/22 dividers, and just 3 minutes from Future School & City Club.',
-    growthRate: '+28% سنوياً',
-    rentalYield: '10% - 12%',
     character: 'فيلات وعمارات سكنية فاخرة بمداخل خاصة وشوارع بعرض 24م - 30م',
     characterEn: 'Neoclassical private residences with 24-30m wide boulevards',
     projectsInDistrict: [
@@ -451,32 +439,7 @@ export default function SadatDistrictsExplorer() {
             <div className="lg:col-span-5 flex flex-col gap-6">
               {/* Stat Highlights Card */}
               <div className="rounded-xl p-6 bg-ish-black/80 border border-white/10 shadow-inner">
-                <h4 className="text-xs uppercase tracking-wider text-ish-gray-light font-bold mb-4 flex items-center justify-between">
-                  <span>{isAr ? 'مؤشرات الأداء الاستثماري' : 'Investment Metrics'}</span>
-                  <span className="text-[10px] text-ish-gold font-mono">2026/2027</span>
-                </h4>
-
-                <div className="grid grid-cols-2 gap-4 text-center">
-                  <div className="p-4 rounded-lg bg-white/5 border border-white/5">
-                    <span className="block text-2xl sm:text-3xl font-black gold-gradient-text">
-                      {activeDistrict.growthRate}
-                    </span>
-                    <span className="text-xs text-ish-gray-light mt-1 block">
-                      {isAr ? 'معدل النمو الرأسمالي' : 'Capital Appreciation'}
-                    </span>
-                  </div>
-
-                  <div className="p-4 rounded-lg bg-white/5 border border-white/5">
-                    <span className="block text-2xl sm:text-3xl font-black text-emerald-400">
-                      {activeDistrict.rentalYield}
-                    </span>
-                    <span className="text-xs text-ish-gray-light mt-1 block">
-                      {isAr ? 'العائد الإيجاري السنوي' : 'Annual Rental Yield'}
-                    </span>
-                  </div>
-                </div>
-
-                <div className="mt-4 pt-4 border-t border-white/10">
+                <div>
                   <span className="block text-xs text-ish-gray-light mb-1">
                     {isAr ? 'الطابع والنمط المعماري:' : 'Architectural Typology:'}
                   </span>

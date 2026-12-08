@@ -4,6 +4,7 @@ import { useState, useRef, useCallback, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { useLanguage } from '@/i18n/LanguageProvider';
+import MobileMore from '@/components/ui/MobileMore';
 
 // Custom Animated Number component for statistics
 function AnimatedNumber({ target, suffix = '', prefix = '' }: { target: number; suffix?: string; prefix?: string }) {
@@ -417,7 +418,7 @@ export default function WhyIshbiliaPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <MobileMore show={3} count={trustPillars.length} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {trustPillars.map((pillar, idx) => (
               <div
                 key={idx}
@@ -454,7 +455,7 @@ export default function WhyIshbiliaPage() {
                 </div>
               </div>
             ))}
-          </div>
+          </MobileMore>
         </div>
       </section>
 
@@ -556,7 +557,7 @@ export default function WhyIshbiliaPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <MobileMore show={3} count={materialsList.length} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {materialsList.map((mat, i) => (
               <div
                 key={i}
@@ -576,7 +577,7 @@ export default function WhyIshbiliaPage() {
                 </div>
               </div>
             ))}
-          </div>
+          </MobileMore>
         </div>
       </section>
 
@@ -600,7 +601,7 @@ export default function WhyIshbiliaPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+          <MobileMore show={2} count={guaranteesCharter.length} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
             {guaranteesCharter.map((guar, index) => (
               <div
                 key={index}
@@ -622,7 +623,7 @@ export default function WhyIshbiliaPage() {
                 </div>
               </div>
             ))}
-          </div>
+          </MobileMore>
         </div>
       </section>
 
@@ -646,7 +647,7 @@ export default function WhyIshbiliaPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <MobileMore show={1} count={caseStudies.length} className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {caseStudies.map((cs, i) => (
               <div
                 key={i}
@@ -676,7 +677,7 @@ export default function WhyIshbiliaPage() {
                 </div>
               </div>
             ))}
-          </div>
+          </MobileMore>
         </div>
       </section>
 
@@ -695,7 +696,7 @@ export default function WhyIshbiliaPage() {
             <div className="gold-line max-w-xs mx-auto mb-4" />
           </div>
 
-          <div className="space-y-4">
+          <MobileMore show={4} count={decisionFaqs.length} className="space-y-4">
             {decisionFaqs.map((faq, index) => {
               const isOpen = openFaq === index;
               return (
@@ -728,7 +729,7 @@ export default function WhyIshbiliaPage() {
                 </div>
               );
             })}
-          </div>
+          </MobileMore>
         </div>
       </section>
 

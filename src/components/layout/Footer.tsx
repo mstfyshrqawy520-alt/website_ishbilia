@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { useLanguage } from '@/i18n/LanguageProvider';
+import MobileMore from '@/components/ui/MobileMore';
 
 export default function Footer() {
   const { lang } = useLanguage();
@@ -184,7 +185,7 @@ export default function Footer() {
       {/* 2. Institutional Trust Pillars Bar */}
       {/* ========================================================================= */}
       <div className="relative z-10 border-b border-white/10 bg-ish-black/60 py-8 px-4 sm:px-6">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <MobileMore show={2} count={trustPillars.length} className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {trustPillars.map((pillar, idx) => (
             <div
               key={idx}
@@ -203,7 +204,7 @@ export default function Footer() {
               </div>
             </div>
           ))}
-        </div>
+        </MobileMore>
       </div>
 
       {/* ========================================================================= */}
@@ -267,7 +268,7 @@ export default function Footer() {
               <span>{isAr ? 'مناطق السادات الاستثمارية' : 'Sadat Districts Hub'}</span>
             </h4>
 
-            <ul className="space-y-3">
+            <MobileMore as="ul" show={3} count={sadatDistricts.length} className="space-y-3">
               {sadatDistricts.map((district, idx) => (
                 <li key={idx}>
                   <Link
@@ -283,7 +284,7 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
-            </ul>
+            </MobileMore>
 
             <div className="mt-4 pt-3 border-t border-white/5">
               <Link
@@ -303,7 +304,7 @@ export default function Footer() {
               <span>{isAr ? 'بوابات العملاء' : 'Client Portals'}</span>
             </h4>
 
-            <ul className="space-y-2.5">
+            <MobileMore as="ul" show={4} count={quickPortals.length} className="space-y-2.5">
               {quickPortals.map((portal, idx) => (
                 <li key={idx}>
                   <Link
@@ -314,7 +315,7 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
-            </ul>
+            </MobileMore>
           </div>
 
           {/* Col 4: Corporate Headquarters & Hours (3 cols) */}

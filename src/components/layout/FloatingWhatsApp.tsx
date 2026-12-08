@@ -10,7 +10,7 @@ export default function FloatingWhatsApp() {
   return (
     <aside
       aria-label={isAr ? 'روابط التواصل السريع' : 'Quick contact links'}
-      className="fixed left-3 sm:left-5 top-1/2 -translate-y-1/2 z-40 flex flex-col items-center gap-2.5 p-2 sm:p-2.5 rounded-full bg-black/30 backdrop-blur-2xl border border-white/10 shadow-2xl shadow-black/60"
+      className="contact-dock fixed left-3 sm:left-5 top-1/2 -translate-y-1/2 z-40 flex flex-col items-center gap-2.5 p-2 sm:p-2.5 rounded-full bg-black/30 backdrop-blur-2xl border border-white/10 shadow-2xl shadow-black/60"
     >
       {/* 1. WhatsApp — gray default, green on hover */}
       <a

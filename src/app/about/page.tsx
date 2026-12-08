@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, useCallback } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { useLanguage } from '@/i18n/LanguageProvider';
+import MobileMore from '@/components/ui/MobileMore';
 
 // Custom animated counter using IntersectionObserver
 function AnimatedNumber({ target, suffix = '', prefix = '' }: { target: number; suffix?: string; prefix?: string }) {
@@ -437,7 +438,7 @@ export default function AboutPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <MobileMore show={2} count={4} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {/* 1. Vision */}
             <div className="glass-card rounded-2xl p-8 border border-white/10 hover:border-ish-gold/50 transition-all duration-300 group flex flex-col justify-between shadow-xl">
               <div>
@@ -520,7 +521,7 @@ export default function AboutPage() {
                 {isAr ? 'ميثاق شرف مهني' : 'Professional Code of Honor'}
               </div>
             </div>
-          </div>
+          </MobileMore>
         </div>
       </section>
 
@@ -546,7 +547,7 @@ export default function AboutPage() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <MobileMore show={1} count={3} className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Project 1 */}
             <div className="glass-card rounded-2xl overflow-hidden border border-white/10 hover:border-ish-gold/50 transition-all duration-300 group shadow-xl">
               <div className="aspect-[4/3] relative overflow-hidden">
@@ -642,7 +643,7 @@ export default function AboutPage() {
                 </div>
               </div>
             </div>
-          </div>
+          </MobileMore>
         </div>
       </section>
 
@@ -677,7 +678,7 @@ export default function AboutPage() {
           </div>
 
           {/* Vertical Timeline */}
-          <div className="relative">
+          <MobileMore show={4} count={t.story.chapters.length + 1} className="relative">
             {/* Center Line with gold gradient */}
             <div className="absolute top-0 bottom-0 left-6 md:left-1/2 w-[2px] bg-gradient-to-b from-ish-gold via-ish-gold/40 to-ish-gold md:-translate-x-[1px]" />
 
@@ -747,7 +748,7 @@ export default function AboutPage() {
                 </div>
               );
             })}
-          </div>
+          </MobileMore>
 
           {/* Memorable Story Closing Quote */}
           <div className="mt-24 text-center p-8 sm:p-14 rounded-2xl bg-gradient-to-r from-ish-gold/10 via-ish-gold/5 to-ish-gold/10 border border-ish-gold/40 shadow-2xl relative backdrop-blur-md">
@@ -788,7 +789,7 @@ export default function AboutPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <MobileMore show={1} count={3} className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Leader 1 */}
             <div className="glass-card rounded-2xl p-8 border border-white/10 hover:border-ish-gold/40 transition-all duration-300 text-center flex flex-col items-center group shadow-xl">
               <div className="w-24 h-24 rounded-full bg-gradient-to-br from-ish-gold/20 via-ish-gold/5 to-transparent border-2 border-ish-gold/50 flex items-center justify-center mb-6 text-ish-gold group-hover:scale-105 transition-transform shadow-lg shadow-ish-gold/10">
@@ -872,7 +873,7 @@ export default function AboutPage() {
                 <span>{isAr ? 'توثيق رسمي' : 'Official Certifications'}</span>
               </div>
             </div>
-          </div>
+          </MobileMore>
         </div>
       </section>
 
@@ -896,7 +897,7 @@ export default function AboutPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <MobileMore show={1} count={3} className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Testimonial 1 */}
             <div className="glass-card rounded-2xl p-8 border border-white/10 hover:border-ish-gold/40 transition-all duration-300 flex flex-col justify-between shadow-xl relative">
               <div>
@@ -990,7 +991,7 @@ export default function AboutPage() {
                 </div>
               </div>
             </div>
-          </div>
+          </MobileMore>
         </div>
       </section>
 

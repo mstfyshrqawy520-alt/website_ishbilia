@@ -7,6 +7,7 @@ import { useLanguage } from '@/i18n/LanguageProvider';
 import { projectsData, Project, getProjectLocationUrl } from '@/data/projects';
 import ProjectModal from '@/components/projects/ProjectModal';
 import { usePlotMapModal } from '@/context/PlotMapContext';
+import MobileMore from '@/components/ui/MobileMore';
 
 type FilterType =
   | 'all'
@@ -173,7 +174,7 @@ export default function ProjectsPage() {
                     {(isAr ? featuredProject.locationHighlights : featuredProject.locationHighlightsEn).map((h, i) => (
                       <div key={i} className="flex items-center gap-2 text-ish-white/90">
                         <span className="text-ish-gold shrink-0">📍</span>
-                        <span className="truncate">{h}</span>
+                        <span className="break-words min-w-0">{h}</span>
                       </div>
                     ))}
                   </div>
@@ -320,7 +321,7 @@ export default function ProjectsPage() {
               </button>
             </div>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <MobileMore show={6} count={filteredProjects.length} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {filteredProjects.map((project) => {
                 // Calculate specs
                 const groundWithGarden = project.units.find((u) => u.gardenArea && u.gardenArea > 0);
@@ -376,7 +377,7 @@ export default function ProjectsPage() {
                         {project.locationHighlights.length > 0 && (
                           <div className="flex items-center gap-1.5 text-xs text-ish-gray-light mb-3">
                             <span className="text-ish-gold">📍</span>
-                            <span className="truncate">
+                            <span className="break-words min-w-0">
                               {isAr ? project.locationHighlights[0] : project.locationHighlightsEn[0]}
                             </span>
                           </div>
@@ -448,7 +449,7 @@ export default function ProjectsPage() {
                   </div>
                 );
               })}
-            </div>
+            </MobileMore>
           )}
         </div>
       </section>

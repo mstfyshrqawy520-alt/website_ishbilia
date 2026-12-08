@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /api/
-Sitemap: https://ishbilia.dev/sitemap.xml
+Sitemap: https://websiteishbilia.vercel.app/sitemap.xml

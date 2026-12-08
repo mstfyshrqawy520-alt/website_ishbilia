@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { useLanguage } from '@/i18n/LanguageProvider';
 import { useScrollReveal } from '@/lib/motion/useScrollAnimation';
+import MobileMore from '@/components/ui/MobileMore';
 
 export default function LandOwners() {
   const { lang } = useLanguage();
@@ -559,7 +560,7 @@ ${ownerNotes || 'Requesting a zoning audit and a private executive meeting to ag
             <div className="gold-line max-w-xs mx-auto mb-4" />
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-4">
+          <MobileMore show={2} count={roadmapSteps.length} className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-4">
             {roadmapSteps.map((step, idx) => (
               <div
                 key={idx}
@@ -586,7 +587,7 @@ ${ownerNotes || 'Requesting a zoning audit and a private executive meeting to ag
                 </div>
               </div>
             ))}
-          </div>
+          </MobileMore>
         </div>
 
         {/* 4. The 4 Ironclad Guarantees for Land Owners */}

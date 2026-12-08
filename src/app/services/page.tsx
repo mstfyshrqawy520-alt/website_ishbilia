@@ -4,6 +4,7 @@ import { useState, useId } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { useLanguage } from '@/i18n/LanguageProvider';
+import MobileMore from '@/components/ui/MobileMore';
 
 // Service types and interfaces
 interface ServiceItem {
@@ -666,7 +667,7 @@ export default function ServicesPage() {
           </div>
 
           {/* Service Cards Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <MobileMore show={3} count={filteredServices.length} className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {filteredServices.map((service) => (
               <div
                 key={service.id}
@@ -761,7 +762,7 @@ export default function ServicesPage() {
                 </div>
               </div>
             ))}
-          </div>
+          </MobileMore>
         </div>
       </section>
 
@@ -786,7 +787,7 @@ export default function ServicesPage() {
           </div>
 
           {/* Comparison Table / Cards */}
-          <div className="space-y-4 max-w-5xl mx-auto">
+          <MobileMore show={2} count={comparisonItems.length} className="space-y-4 max-w-5xl mx-auto">
             {comparisonItems.map((item, index) => (
               <div
                 key={index}
@@ -825,7 +826,7 @@ export default function ServicesPage() {
                 </div>
               </div>
             ))}
-          </div>
+          </MobileMore>
         </div>
       </section>
 
@@ -931,7 +932,7 @@ export default function ServicesPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+          <MobileMore show={2} count={engineeringStandards.length} className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
             {engineeringStandards.map((std, idx) => (
               <div
                 key={idx}
@@ -948,7 +949,7 @@ export default function ServicesPage() {
                 </p>
               </div>
             ))}
-          </div>
+          </MobileMore>
         </div>
       </section>
 
@@ -1103,7 +1104,7 @@ export default function ServicesPage() {
             <div className="gold-line max-w-xs mx-auto mb-4" />
           </div>
 
-          <div className="space-y-4">
+          <MobileMore show={4} count={faqsData.length} className="space-y-4">
             {faqsData.map((faq, index) => {
               const isOpen = openFaq === index;
               return (
@@ -1136,7 +1137,7 @@ export default function ServicesPage() {
                 </div>
               );
             })}
-          </div>
+          </MobileMore>
         </div>
       </section>
 

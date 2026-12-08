@@ -3,6 +3,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { useLanguage } from '@/i18n/LanguageProvider';
+import MobileMore from '@/components/ui/MobileMore';
 
 export default function PortfolioPage() {
   const { lang } = useLanguage();
@@ -58,7 +59,7 @@ export default function PortfolioPage() {
       {/* Gallery Grid */}
       <section className="py-16 section-dark">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
+          <MobileMore show={3} count={galleryItems.length} className="grid grid-cols-1 md:grid-cols-2 gap-10">
             {galleryItems.map((item, index) => (
               <div
                 key={index}
@@ -105,7 +106,7 @@ export default function PortfolioPage() {
                 </div>
               </div>
             ))}
-          </div>
+          </MobileMore>
 
           {/* CTA */}
           <div className="text-center mt-16 p-8 rounded-xl bg-gradient-to-r from-ish-navy/40 via-ish-dark to-ish-navy/40 border border-ish-gold/30">

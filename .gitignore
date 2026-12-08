@@ -42,3 +42,6 @@ next-env.d.ts
 
 # raw photos/assets source
 /photo/
+
+# original media, kept locally only
+/photo/

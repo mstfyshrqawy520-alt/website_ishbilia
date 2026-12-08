@@ -4,7 +4,6 @@ import { useEffect, useRef } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { useLanguage } from '@/i18n/LanguageProvider';
-import { motion } from 'framer-motion';
 
 export default function Hero() {
   const { lang } = useLanguage();
@@ -32,7 +31,7 @@ export default function Hero() {
 
   return (
     <section
-      className="relative min-h-screen h-screen w-full flex flex-col justify-between items-center overflow-hidden isolate"
+      className="relative min-h-[100svh] w-full flex flex-col justify-between items-center overflow-hidden isolate"
       id="hero"
     >
       {/* 1. Luminous Architectural Sunset Palace Background */}
@@ -61,11 +60,9 @@ export default function Hero() {
       {/* 3. Center Stage Content (Floating Open Design - Exactly matching mockup) */}
       <div className="section-container relative z-10 text-center my-auto flex flex-col items-center">
         {/* Elegant Kicker Badge */}
-        <motion.div
-          initial={{ opacity: 0, y: 15 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.15 }}
-          className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/45 backdrop-blur-md border border-ish-gold/50 text-ish-gold text-xs sm:text-sm font-medium mb-5 shadow-lg"
+        <div
+          style={{ animationDelay: '0.15s' }}
+          className="hero-in inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/45 backdrop-blur-md border border-ish-gold/50 text-ish-gold text-xs sm:text-sm font-medium mb-5 shadow-lg"
         >
           <span className="text-ish-gold font-bold">✦</span>
           <span>
@@ -74,14 +71,12 @@ export default function Hero() {
               : 'Exceptional Real Estate Development - Sadat City'}
           </span>
           <span className="text-ish-gold font-bold">✦</span>
-        </motion.div>
+        </div>
 
         {/* Big Dominant Headline */}
-        <motion.h1
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.3 }}
-          className="hero-3d-title text-4xl sm:text-6xl md:text-7xl lg:text-[5rem] font-black leading-[1.18] text-ish-white mb-5 tracking-tight"
+        <h1
+          style={{ animationDelay: '0.3s' }}
+          className="hero-in hero-3d-title text-4xl sm:text-6xl md:text-7xl lg:text-[5rem] font-black leading-[1.18] text-ish-white mb-5 tracking-tight"
         >
           {isAr ? (
             <>
@@ -92,14 +87,12 @@ export default function Hero() {
               Building the <span className="gold-gradient-text">Future</span>, Crafting <span className="gold-gradient-text">Trust</span>
             </>
           )}
-        </motion.h1>
+        </h1>
 
         {/* Subtitle Paragraph with 3D Text Shadow */}
-        <motion.p
-          initial={{ opacity: 0, y: 15 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.45 }}
-          className="hero-3d-text text-white/95 text-base sm:text-lg md:text-xl max-w-3xl mx-auto mb-8 leading-relaxed font-medium"
+        <p
+          style={{ animationDelay: '0.45s' }}
+          className="hero-in hero-3d-text text-white/95 text-base sm:text-lg md:text-xl max-w-3xl mx-auto mb-8 leading-relaxed font-medium"
         >
           {isAr ? (
             <>
@@ -114,14 +107,12 @@ export default function Hero() {
               and lasting value in Sadat City
             </>
           )}
-        </motion.p>
+        </p>
 
         {/* Dual Action CTA Buttons (Centered Side-by-Side) */}
-        <motion.div
-          initial={{ opacity: 0, y: 15 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.6 }}
-          className="flex flex-wrap sm:flex-nowrap items-center justify-center gap-3 sm:gap-5 mb-8 sm:mb-10 w-full px-2"
+        <div
+          style={{ animationDelay: '0.6s' }}
+          className="hero-in flex flex-wrap sm:flex-nowrap items-center justify-center gap-3 sm:gap-5 mb-8 sm:mb-10 w-full px-2"
         >
           {/* Primary CTA (Right in RTL): Discover Projects */}
           <Link
@@ -143,14 +134,12 @@ export default function Hero() {
           >
             <span>{isAr ? 'طوّر أرضك معنا' : 'Develop Your Land'}</span>
           </Link>
-        </motion.div>
+        </div>
 
         {/* 4. The 4 Stats Floating Bar with Exact Metrics and Line-Art Icons */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.75 }}
-          className="w-full max-w-4xl mx-auto rounded-2xl bg-black/40 backdrop-blur-xl border border-ish-gold/30 px-3 sm:px-8 py-3.5 sm:py-4 shadow-2xl shadow-black/80 grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4"
+        <div
+          style={{ animationDelay: '0.75s' }}
+          className="hero-in w-full max-w-4xl mx-auto rounded-2xl bg-black/40 backdrop-blur-xl border border-ish-gold/30 px-3 sm:px-8 py-3.5 sm:py-4 shadow-2xl shadow-black/80 grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4"
         >
           {/* Stat 1: +2000 رخصة معتمدة */}
           <div className="flex items-center gap-2.5 sm:gap-3">
@@ -169,8 +158,6 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="hidden sm:block h-8 w-px bg-white/15" />
-
           {/* Stat 2: 3 مشروعات مميزة */}
           <div className="flex items-center gap-2.5 sm:gap-3">
             <div className="w-10 h-10 rounded-xl bg-ish-gold/15 border border-ish-gold/35 flex items-center justify-center text-ish-gold shrink-0">
@@ -187,8 +174,6 @@ export default function Hero() {
               </span>
             </div>
           </div>
-
-          <div className="hidden sm:block h-8 w-px bg-white/15" />
 
           {/* Stat 3: 9 مراحل متكاملة */}
           <div className="flex items-center gap-2.5 sm:gap-3">
@@ -207,8 +192,6 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="hidden md:block h-8 w-px bg-white/15" />
-
           {/* Stat 4: 110م² حدائق خاصة */}
           <div className="flex items-center gap-2.5 sm:gap-3">
             <div className="w-10 h-10 rounded-xl bg-ish-gold/15 border border-ish-gold/35 flex items-center justify-center text-ish-gold shrink-0">
@@ -225,22 +208,20 @@ export default function Hero() {
               </span>
             </div>
           </div>
-        </motion.div>
+        </div>
       </div>
 
       {/* 5. Bottom Scroll Down Indicator */}
       <div className="relative z-10 pb-5 pointer-events-none">
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1, duration: 0.8 }}
-          className="flex flex-col items-center gap-1.5"
+        <div
+          style={{ animationDelay: '1s' }}
+          className="hero-in flex flex-col items-center gap-1.5"
         >
           <span className="text-ish-gray-light text-[11px] tracking-wider uppercase font-semibold">
             {isAr ? 'إستكشف عالم أشبيلية' : 'Explore Ishbilia World'}
           </span>
           <div className="w-0.5 h-6 bg-gradient-to-b from-ish-gold to-transparent animate-pulse" />
-        </motion.div>
+        </div>
       </div>
 
       {/* Seamless bottom fade — no hard edge */}

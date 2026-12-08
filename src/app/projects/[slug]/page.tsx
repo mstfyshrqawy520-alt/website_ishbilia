@@ -7,6 +7,7 @@ import Image from 'next/image';
 import { useLanguage } from '@/i18n/LanguageProvider';
 import { projectsData, Project, ProjectUnit, getProjectLocationUrl } from '@/data/projects';
 import { usePlotMapModal } from '@/context/PlotMapContext';
+import MobileMore from '@/components/ui/MobileMore';
 
 export default function ProjectDetailPage() {
   const params = useParams();
@@ -416,7 +417,7 @@ Please provide official pricing, installment plans, and arrange a site inspectio
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
             {/* Units List (5 cols) */}
-            <div className="lg:col-span-5 space-y-3">
+            <MobileMore show={3} count={project.units.length} className="lg:col-span-5 space-y-3">
               {project.units.map((unit) => (
                 <div
                   key={unit.id}
@@ -450,7 +451,7 @@ Please provide official pricing, installment plans, and arrange a site inspectio
                   </div>
                 </div>
               ))}
-            </div>
+            </MobileMore>
 
             {/* Selected Unit Details & Booking Card (7 cols) */}
             {selectedUnit && (

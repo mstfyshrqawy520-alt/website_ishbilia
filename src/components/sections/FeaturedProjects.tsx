@@ -8,6 +8,7 @@ import { useScrollReveal } from '@/lib/motion/useScrollAnimation';
 import { projectsData, Project, getProjectLocationUrl } from '@/data/projects';
 import ProjectModal from '@/components/projects/ProjectModal';
 import { usePlotMapModal } from '@/context/PlotMapContext';
+import MobileMore from '@/components/ui/MobileMore';
 
 type FilterType = 'all' | 'apartments' | 'gardens' | 'commercial';
 
@@ -101,7 +102,7 @@ export default function FeaturedProjects() {
         </div>
 
         {/* 2. Projects Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full">
+        <MobileMore show={2} count={displayedProjects.length} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full">
           {displayedProjects.map((project) => {
             const totalUnits = project.units.length;
             const minArea = project.units.length > 0 ? Math.min(...project.units.map((u) => u.area)) : 140;
@@ -210,7 +211,7 @@ export default function FeaturedProjects() {
                   </div>
 
                   {/* Dual Action Buttons */}
-                  <div className="pt-4 border-t border-white/10 flex flex-col sm:flex-row items-center gap-2.5">
+                  <div className="pt-4 border-t border-white/10 flex flex-col sm:flex-row items-center gap-2.5 sm:flex-wrap">
                     {/* Primary Action: Navigate to Dedicated Project Page */}
                     <Link
                       href={`/projects/${project.slug}`}
@@ -247,7 +248,7 @@ export default function FeaturedProjects() {
               </div>
             );
           })}
-        </div>
+        </MobileMore>
 
         {/* View All Projects Footer Link */}
         <div className="mt-12 text-center">

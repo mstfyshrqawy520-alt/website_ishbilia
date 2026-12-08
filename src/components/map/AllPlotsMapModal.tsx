@@ -96,10 +96,10 @@ export default function AllPlotsMapModal() {
   return (
     <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/85 backdrop-blur-md p-2 sm:p-4 md:p-6 animate-fadeIn">
       {/* Modal Container */}
-      <div className="relative w-full max-w-6xl h-[92vh] max-h-[920px] bg-zinc-950 border border-ish-gold/40 rounded-3xl shadow-2xl flex flex-col overflow-hidden">
+      <div className="pm-modal relative w-full max-w-6xl h-[92vh] max-h-[920px] bg-zinc-950 border border-ish-gold/40 rounded-3xl shadow-2xl flex flex-col overflow-hidden">
         
         {/* Modal Header */}
-        <div className="p-3.5 sm:p-5 bg-gradient-to-r from-zinc-950 via-zinc-900 to-zinc-950 border-b border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shrink-0">
+        <div className="pm-head p-3.5 sm:p-5 bg-gradient-to-r from-zinc-950 via-zinc-900 to-zinc-950 border-b border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shrink-0">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-ish-gold/15 text-ish-gold flex items-center justify-center text-xl shrink-0 border border-ish-gold/30">
               🗺️
@@ -199,7 +199,7 @@ export default function AllPlotsMapModal() {
           />
 
           {/* Floating Selected Plot Card on Map */}
-          <div className="absolute bottom-3 start-3 end-3 sm:end-auto sm:max-w-md bg-zinc-950/95 backdrop-blur-md border-2 border-ish-gold/50 rounded-2xl p-4 shadow-2xl z-[1000] text-ish-white space-y-3 pointer-events-auto">
+          <div className="pm-card absolute bottom-3 start-3 end-3 sm:end-auto sm:max-w-md bg-zinc-950/95 backdrop-blur-md border-2 border-ish-gold/50 rounded-2xl p-4 shadow-2xl z-[1000] text-ish-white space-y-3 pointer-events-auto">
             <div className="flex items-start justify-between gap-2">
               <div className="space-y-0.5">
                 <div className="flex items-center gap-2">
@@ -234,7 +234,7 @@ export default function AllPlotsMapModal() {
             </div>
 
             {/* GPS & Action Buttons */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+            <div className="grid grid-cols-2 gap-2 pt-1">
               {/* Direct Google Maps GPS Button */}
               {currentPlotData?.mapsUrl && (
                 <a

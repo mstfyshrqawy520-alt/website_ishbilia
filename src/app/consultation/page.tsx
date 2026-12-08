@@ -5,6 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useLanguage } from '@/i18n/LanguageProvider';
 import SectionDivider from '@/components/ui/SectionDivider';
+import MobileMore from '@/components/ui/MobileMore';
 
 type AdvisoryTrack = 'residential' | 'land' | 'commercial' | 'engineering';
 type MeetingFormat = 'in-person' | 'zoom' | 'phone' | 'whatsapp';
@@ -924,7 +925,7 @@ export default function ConsultationPage() {
             <div className="gold-line max-w-xs mx-auto mb-4" />
           </div>
 
-          <div className="max-w-3xl mx-auto space-y-4">
+          <MobileMore show={4} count={faqs.length} className="max-w-3xl mx-auto space-y-4">
             {faqs.map((faq, idx) => {
               const isOpen = openFaq === idx;
               return (
@@ -957,7 +958,7 @@ export default function ConsultationPage() {
                 </div>
               );
             })}
-          </div>
+          </MobileMore>
 
           {/* Bottom Direct CTA */}
           <div className="mt-12 text-center">
