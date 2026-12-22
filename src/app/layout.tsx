@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://websiteishbilia.vercel.app"),
   title: "إشبيلية | Ishbilia Real Estate Development - شركة إشبيلية للتطوير العقاري",
   description: "شركة إشبيلية للتطوير العقاري — نبني مدينة أفضل مشروع بعد مشروع. خدمات تطوير عقاري متكاملة في مدينة السادات: تصميم معماري، بناء، تراخيص، تشطيبات، وتطوير أراضي.",
+  alternates: { canonical: "/" },
   keywords: "إشبيلية, Ishbilia, تطوير عقاري, مدينة السادات, عقارات, بناء, تراخيص, real estate, development, Sadat City",
   openGraph: {
     title: "إشبيلية | Ishbilia Real Estate Development",
